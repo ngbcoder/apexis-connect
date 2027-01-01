@@ -1,0 +1,11 @@
+[Unit]
+Description=Apexis Connect device bridge daemon
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/kdeconnectd
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
