@@ -1,0 +1,38 @@
+{
+    "classes": [
+        {
+            "className": "LockedPointer",
+            "lineNumber": 28,
+            "object": true,
+            "qualifiedClassName": "LockedPointer",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 38,
+                    "name": "locked",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 40,
+                    "name": "unlocked",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "QtWayland::zwp_locked_pointer_v1"
+                }
+            ]
+        }
+    ],
+    "inputFile": "pointerlockerwayland.cpp",
+    "outputRevision": 69
+}

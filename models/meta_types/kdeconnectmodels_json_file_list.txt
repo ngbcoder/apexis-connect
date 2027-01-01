@@ -1,0 +1,8 @@
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_commandsmodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_devicesmodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_devicespluginfilterproxymodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_devicessortproxymodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_notificationsmodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_pluginmodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_remotecommandsmodel.cpp.json
+/home/hoid/lp/apexis-connect/models/kdeconnectmodels_autogen/include/moc_remotesinksmodel.cpp.json

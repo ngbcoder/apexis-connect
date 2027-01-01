@@ -1,0 +1,25 @@
+<RCC>
+  <qresource prefix="/qt/qml/org/kde/kdeconnect/app/">
+    <file alias="Main.qml">/home/hoid/lp/apexis-connect/app/qml/Main.qml</file>
+    <file alias="mpris.qml">/home/hoid/lp/apexis-connect/app/qml/mpris.qml</file>
+    <file alias="mousepad.qml">/home/hoid/lp/apexis-connect/app/qml/mousepad.qml</file>
+    <file alias="presentationRemote.qml">/home/hoid/lp/apexis-connect/app/qml/presentationRemote.qml</file>
+    <file alias="PluginItem.qml">/home/hoid/lp/apexis-connect/app/qml/PluginItem.qml</file>
+    <file alias="BatteryInfo.qml">/home/hoid/lp/apexis-connect/app/qml/BatteryInfo.qml</file>
+    <file alias="ConnectivityInfo.qml">/home/hoid/lp/apexis-connect/app/qml/ConnectivityInfo.qml</file>
+    <file alias="DevicePage.qml">/home/hoid/lp/apexis-connect/app/qml/DevicePage.qml</file>
+    <file alias="runcommand.qml">/home/hoid/lp/apexis-connect/app/qml/runcommand.qml</file>
+    <file alias="volume.qml">/home/hoid/lp/apexis-connect/app/qml/volume.qml</file>
+    <file alias="MprisSlider.qml">/home/hoid/lp/apexis-connect/app/qml/MprisSlider.qml</file>
+    <file alias="PluginSettings.qml">/home/hoid/lp/apexis-connect/app/qml/PluginSettings.qml</file>
+    <file alias="Settings.qml">/home/hoid/lp/apexis-connect/app/qml/Settings.qml</file>
+    <file alias="WelcomePage.qml">/home/hoid/lp/apexis-connect/app/qml/WelcomePage.qml</file>
+    <file alias="NotificationPanel.qml">/home/hoid/lp/apexis-connect/app/qml/NotificationPanel.qml</file>
+    <file alias="HeroHeader.qml">/home/hoid/lp/apexis-connect/app/qml/HeroHeader.qml</file>
+    <file alias="IconBadge.qml">/home/hoid/lp/apexis-connect/app/qml/IconBadge.qml</file>
+    <file alias="SectionLabel.qml">/home/hoid/lp/apexis-connect/app/qml/SectionLabel.qml</file>
+    <file alias="StatusBannerCard.qml">/home/hoid/lp/apexis-connect/app/qml/StatusBannerCard.qml</file>
+    <file alias="EmptyStateCard.qml">/home/hoid/lp/apexis-connect/app/qml/EmptyStateCard.qml</file>
+  </qresource>
+</RCC>
+

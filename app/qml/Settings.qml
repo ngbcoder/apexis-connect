@@ -13,33 +13,71 @@ Kirigami.ScrollablePage
 {
     id: page
     title: i18nc("@title:window", "Settings")
+    leftPadding: 0
+    rightPadding: 0
+    topPadding: 0
+    bottomPadding: 24
+
+    DBusProperty {
+        id: announcedNameProperty
+        object: DaemonDbusInterface
+        read: "announcedName"
+        defaultValue: ""
+    }
 
     ColumnLayout
     {
+        spacing: 12
+
+        HeroHeader {
+            Layout.fillWidth: true
+            compact: true
+            iconName: "kdeconnect"
+            title: i18nc("@title:window", "Settings")
+            subtitle: announcedNameProperty.value
+
+            Rectangle {
+                visible: announcedNameProperty.value.length > 0
+                radius: 10
+                color: Qt.rgba(1, 1, 1, 0.16)
+                border.width: 1
+                border.color: Qt.rgba(1, 1, 1, 0.4)
+                implicitWidth: badgeText.implicitWidth + 20
+                implicitHeight: 26
+
+                Label {
+                    id: badgeText
+                    anchors.centerIn: parent
+                    text: i18n("KDE Connect")
+                    color: "white"
+                    font.pixelSize: 12
+                }
+            }
+        }
 
         FormCard.FormCard {
-            Layout.topMargin: Kirigami.Units.gridUnit
+            Layout.fillWidth: true
+            Layout.leftMargin: 16
+            Layout.rightMargin: 16
 
             FormCard.FormTextFieldDelegate {
                 id: deviceNameField
                 text: announcedNameProperty.value
                 onAccepted: DaemonDbusInterface.setAnnouncedName(text);
                 label: i18n("Device name")
-
-                DBusProperty {
-                    id: announcedNameProperty
-                    object: DaemonDbusInterface
-                    read: "announcedName"
-                    defaultValue: ""
-                }
             }
         }
 
-        FormCard.FormHeader {
-            title: i18nc("@title:group", "Backends")
+        SectionLabel {
+            text: i18nc("@title:group", "Backends")
+            Layout.fillWidth: true
         }
 
         FormCard.FormCard {
+            Layout.fillWidth: true
+            Layout.leftMargin: 16
+            Layout.rightMargin: 16
+
             DBusProperty {
                 id: linkProvidersProperty
                 object: DaemonDbusInterface
@@ -65,8 +103,15 @@ Kirigami.ScrollablePage
             }
         }
 
+        SectionLabel {
+            text: i18n("About")
+            Layout.fillWidth: true
+        }
+
         FormCard.FormCard {
-            Layout.topMargin: Kirigami.Units.gridUnit
+            Layout.fillWidth: true
+            Layout.leftMargin: 16
+            Layout.rightMargin: 16
 
             FormCard.FormButtonDelegate {
                 text: i18n("About KDE Connect")

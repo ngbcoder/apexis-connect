@@ -17,6 +17,10 @@ Kirigami.ScrollablePage {
     id: root
     property QtObject currentDevice
     title: currentDevice.name
+    leftPadding: 0
+    rightPadding: 0
+    topPadding: 0
+    bottomPadding: 24
 
     BatteryInfo {
         id: batteryInfo
@@ -66,10 +70,80 @@ Kirigami.ScrollablePage {
 
     ListView {
         id: pluginsListView
+        spacing: 8
+        bottomMargin: 24
+
+        header: ColumnLayout {
+            width: pluginsListView.width
+            spacing: 12
+
+            HeroHeader {
+                Layout.fillWidth: true
+                compact: true
+                topPadding: 20
+                bottomPadding: 20
+                hubSize: 56
+                iconName: !root.currentDevice.isReachable
+                    ? "network-offline"
+                    : (root.currentDevice.iconName || "smartphone")
+                title: root.currentDevice.name
+                subtitle: {
+                    if (!root.currentDevice.isReachable) {
+                        return i18nd("kdeconnect-app", "This device is not reachable");
+                    }
+                    if (root.currentDevice.isPairRequestedByPeer || root.currentDevice.isPairRequested) {
+                        return i18nd("kdeconnect-app", "Pair requested");
+                    }
+                    if (!root.currentDevice.isPaired) {
+                        return i18nd("kdeconnect-app", "This device is not paired.");
+                    }
+                    return batteryInfo.hasBattery ? batteryInfo.displayString : i18nd("kdeconnect-app", "Connected");
+                }
+                animating: root.currentDevice.isPairRequested || root.currentDevice.isPairRequestedByPeer
+                greenHub: root.currentDevice.isPairRequestedByPeer
+
+                Rectangle {
+                    visible: root.currentDevice.isPairRequested || root.currentDevice.isPairRequestedByPeer
+                    radius: 10
+                    color: Qt.rgba(1, 1, 1, 0.18)
+                    border.width: 1
+                    border.color: Qt.rgba(1, 1, 1, 0.4)
+                    implicitWidth: keyLabel.implicitWidth + 24
+                    implicitHeight: 28
+
+                    QQC2.Label {
+                        id: keyLabel
+                        anchors.centerIn: parent
+                        text: i18n("Key: %1", root.currentDevice.verificationKey)
+                        color: "white"
+                        font.pixelSize: 13
+                        font.weight: Font.DemiBold
+                    }
+                }
+            }
+
+            StatusBannerCard {
+                Layout.fillWidth: true
+                Layout.leftMargin: 16
+                Layout.rightMargin: 16
+                visible: root.currentDevice && !root.currentDevice.isReachable
+                warning: true
+                iconName: "network-offline"
+                message: i18nd("kdeconnect-app", "This device is not reachable")
+            }
+
+            Item {
+                Layout.fillWidth: true
+                Layout.preferredHeight: 4
+                visible: root.currentDevice && root.currentDevice.isReachable && root.currentDevice.isPaired
+            }
+        }
 
         section.property: "section"
-        section.delegate: Kirigami.ListSectionHeader {
+        section.delegate: SectionLabel {
             width: ListView.view.width
+            leftPadding: 20
+            rightPadding: 20
             text: switch (section) {
                 case "action":
                     return i18nc("@title:group device page section header", "Actions");
@@ -98,75 +172,117 @@ Kirigami.ScrollablePage {
                 }
             }
 
-            delegate: QQC2.ItemDelegate {
-                id: pluginDelegate
-                readonly property bool hasSegments: modelData.segments.length > 0
-                text: hasSegments ? "" : Kirigami.MnemonicData.richTextLabel
-                Accessible.name: Kirigami.MnemonicData.plainTextLabel ?? modelData.name // fallback needed for KF < 6.12
-                Accessible.role: modelData.clickable ? Accessible.Button : Accessible.StaticText
-                icon.name: hasSegments ? "" : modelData.iconName
-                implicitHeight: Math.max(implicitBackgroundHeight + topInset + bottomInset,
-                                         (hasSegments ? segmentsFlow.implicitHeight : implicitContentHeight) + topPadding + bottomPadding)
-                highlighted: modelData === sharePlugin && dropArea.containsDrag
-                icon.color: "transparent"
+            delegate: Item {
                 width: pluginsListView.width
-                enabled: true
-                hoverEnabled: modelData.clickable
-                focusPolicy: modelData.clickable ? Qt.StrongFocus : Qt.NoFocus
-                onClicked: {
-                    if (modelData.clickable) {
-                        modelData.onClick()
+                height: pluginDelegate.implicitHeight
+
+                QQC2.ItemDelegate {
+                    id: pluginDelegate
+                    readonly property bool hasSegments: modelData.segments.length > 0
+                    anchors.left: parent.left
+                    anchors.right: parent.right
+                    anchors.leftMargin: 16
+                    anchors.rightMargin: 16
+                    text: hasSegments ? "" : Kirigami.MnemonicData.richTextLabel
+                    Accessible.name: Kirigami.MnemonicData.plainTextLabel ?? modelData.name // fallback needed for KF < 6.12
+                    Accessible.role: modelData.clickable ? Accessible.Button : Accessible.StaticText
+                    icon.name: hasSegments ? "" : modelData.iconName
+                    implicitHeight: Math.max(64, (hasSegments ? segmentsFlow.implicitHeight : contentRow.implicitHeight) + 24)
+                    highlighted: modelData === sharePlugin && dropArea.containsDrag
+                    icon.color: "transparent"
+                    enabled: true
+                    hoverEnabled: modelData.clickable
+                    focusPolicy: modelData.clickable ? Qt.StrongFocus : Qt.NoFocus
+                    onClicked: {
+                        if (modelData.clickable) {
+                            modelData.onClick()
+                        }
                     }
-                }
 
-                Kirigami.MnemonicData.enabled: modelData.clickable && visible
-                Kirigami.MnemonicData.controlType: Kirigami.MnemonicData.MenuItem
-                Kirigami.MnemonicData.label: modelData.name
+                    Kirigami.MnemonicData.enabled: modelData.clickable && visible
+                    Kirigami.MnemonicData.controlType: Kirigami.MnemonicData.MenuItem
+                    Kirigami.MnemonicData.label: modelData.name
 
-                Shortcut {
-                    sequence: pluginDelegate.Kirigami.MnemonicData.sequence
-                    onActivated: clicked()
-                }
+                    Shortcut {
+                        sequence: pluginDelegate.Kirigami.MnemonicData.sequence
+                        onActivated: clicked()
+                    }
 
-                Flow {
-                    id: segmentsFlow
-                    visible: pluginDelegate.hasSegments
-                    x: pluginDelegate.leftPadding
-                    y: pluginDelegate.topPadding + (pluginDelegate.availableHeight - height) / 2
-                    width: pluginDelegate.availableWidth
-                    spacing: Kirigami.Units.largeSpacing
+                    background: Rectangle {
+                        radius: 16
+                        color: pluginDelegate.highlighted
+                            ? Qt.rgba(21/255, 101/255, 192/255, 0.16)
+                            : (pluginDelegate.hovered && modelData.clickable)
+                                ? Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.06)
+                                : Kirigami.Theme.alternateBackgroundColor
+                        border.width: pluginDelegate.highlighted ? 1.5 : 1
+                        border.color: pluginDelegate.highlighted
+                            ? "#1565C0"
+                            : Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
+                    }
 
-                    Repeater {
-                        model: modelData.segments
-                        delegate: RowLayout {
-                            required property var modelData
-                            required property int index
-                            spacing: pluginDelegate.spacing
+                    contentItem: RowLayout {
+                        id: contentRow
+                        visible: !pluginDelegate.hasSegments
+                        spacing: 12
 
-                            QQC2.Label {
-                                visible: index > 0
-                                text: "·"
-                                Layout.rightMargin: Kirigami.Units.largeSpacing - parent.spacing
-                            }
-                            Kirigami.Icon {
-                                source: modelData.iconName
-                                Layout.preferredWidth: pluginDelegate.icon.width || Kirigami.Units.iconSizes.smallMedium
-                                Layout.preferredHeight: pluginDelegate.icon.height || Kirigami.Units.iconSizes.smallMedium
-                            }
-                            QQC2.Label {
-                                text: modelData.text
+                        IconBadge {
+                            iconName: modelData.iconName
+                            badgeSize: 44
+                            containerColor: modelData.section === "info"
+                                ? Qt.rgba(0/255, 131/255, 143/255, 0.14)
+                                : Qt.rgba(21/255, 101/255, 192/255, 0.14)
+                        }
+
+                        QQC2.Label {
+                            text: pluginDelegate.text
+                            elide: Text.ElideRight
+                            font.weight: modelData.clickable ? Font.Medium : Font.Normal
+                            color: Kirigami.Theme.textColor
+                            Layout.fillWidth: true
+                        }
+                    }
+
+                    Flow {
+                        id: segmentsFlow
+                        visible: pluginDelegate.hasSegments
+                        x: 16
+                        y: (pluginDelegate.height - height) / 2
+                        width: pluginDelegate.width - 32
+                        spacing: Kirigami.Units.largeSpacing
+
+                        Repeater {
+                            model: modelData.segments
+                            delegate: RowLayout {
+                                required property var modelData
+                                required property int index
+                                spacing: 6
+
+                                QQC2.Label {
+                                    visible: index > 0
+                                    text: "-"
+                                    Layout.rightMargin: Kirigami.Units.largeSpacing - parent.spacing
+                                }
+                                Kirigami.Icon {
+                                    source: modelData.iconName
+                                    Layout.preferredWidth: 20
+                                    Layout.preferredHeight: 20
+                                }
+                                QQC2.Label {
+                                    text: modelData.text
+                                }
                             }
                         }
                     }
-                }
 
-                MouseArea {
-                    anchors.fill: parent
-                    visible: !modelData.clickable
-                    enabled: visible
-                    acceptedButtons: Qt.AllButtons
-                    hoverEnabled: true
-                    preventStealing: true
+                    MouseArea {
+                        anchors.fill: parent
+                        visible: !modelData.clickable
+                        enabled: visible
+                        acceptedButtons: Qt.AllButtons
+                        hoverEnabled: true
+                        preventStealing: true
+                    }
                 }
             }
         }
@@ -322,50 +438,112 @@ Kirigami.ScrollablePage {
             }
         }
 
-        Kirigami.PlaceholderMessage {
-            text: i18nd("kdeconnect-app", "This device is not paired.")
+        EmptyStateCard {
+            iconName: "network-connect"
+            title: i18nd("kdeconnect-app", "This device is not paired.")
             anchors.centerIn: parent
+            anchors.verticalCenterOffset: 40
+            width: Math.min(parent.width - 32, 380)
             visible: root.currentDevice && root.currentDevice.isReachable && !root.currentDevice.isPaired && !root.currentDevice.isPairRequestedByPeer && !root.currentDevice.isPairRequested
-            helpfulAction: Kirigami.Action {
+
+            QQC2.Button {
                 text: i18ndc("kdeconnect-app", "Request pairing with a given device", "Pair")
-                icon.name:"network-connect"
-                onTriggered: root.currentDevice.requestPairing()
-            }
-        }
-
-        Kirigami.PlaceholderMessage {
-            text: i18nd("kdeconnect-app", "Pair requested\nKey: " + root.currentDevice.verificationKey)
-            anchors.centerIn: parent
-            visible: root.currentDevice && root.currentDevice.isReachable && root.currentDevice.isPairRequested
-            QQC2.BusyIndicator {
+                icon.name: "network-connect"
+                Layout.preferredHeight: 52
+                Layout.preferredWidth: 180
                 Layout.alignment: Qt.AlignHCenter
+                onClicked: root.currentDevice.requestPairing()
+
+                background: Rectangle {
+                    radius: 14
+                    color: parent.hovered ? "#1976D2" : "#1565C0"
+                }
+                contentItem: RowLayout {
+                    spacing: 8
+                    QQC2.Label {
+                        text: parent.parent.text
+                        color: "white"
+                        font.weight: Font.DemiBold
+                        Layout.alignment: Qt.AlignHCenter
+                    }
+                }
             }
         }
 
-        Kirigami.PlaceholderMessage {
-            text: i18n("Pair requested\nKey: " + root.currentDevice.verificationKey)
+        EmptyStateCard {
+            busy: true
+            title: i18nd("kdeconnect-app", "Pair requested")
+            description: i18n("Key: %1", root.currentDevice.verificationKey)
+            anchors.centerIn: parent
+            anchors.verticalCenterOffset: 40
+            width: Math.min(parent.width - 32, 380)
+            visible: root.currentDevice && root.currentDevice.isReachable && root.currentDevice.isPairRequested
+        }
+
+        EmptyStateCard {
+            iconName: "dialog-ok"
+            title: i18nd("kdeconnect-app", "Pair requested")
+            description: i18n("Key: %1", root.currentDevice.verificationKey)
             visible: root.currentDevice && root.currentDevice.isPairRequestedByPeer
             anchors.centerIn: parent
-            spacing: Kirigami.Units.largeSpacing
+            anchors.verticalCenterOffset: 40
+            width: Math.min(parent.width - 32, 380)
+
             RowLayout {
+                Layout.alignment: Qt.AlignHCenter
+                spacing: 12
+
                 QQC2.Button {
                     text: i18nd("kdeconnect-app", "Accept")
-                    icon.name:"dialog-ok"
+                    icon.name: "dialog-ok"
+                    Layout.preferredHeight: 52
+                    Layout.preferredWidth: 130
                     onClicked: root.currentDevice.acceptPairing()
+
+                    background: Rectangle {
+                        radius: 14
+                        color: parent.hovered ? "#388E3C" : "#2E7D32"
+                    }
+                    contentItem: QQC2.Label {
+                        text: parent.text
+                        color: "white"
+                        font.weight: Font.DemiBold
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: Text.AlignVCenter
+                    }
                 }
 
                 QQC2.Button {
                     text: i18nd("kdeconnect-app", "Reject")
-                    icon.name:"dialog-cancel"
+                    icon.name: "dialog-cancel"
+                    Layout.preferredHeight: 52
+                    Layout.preferredWidth: 130
                     onClicked: root.currentDevice.cancelPairing()
+
+                    background: Rectangle {
+                        radius: 14
+                        color: "transparent"
+                        border.width: 1
+                        border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.3)
+                    }
+                    contentItem: QQC2.Label {
+                        text: parent.text
+                        color: Kirigami.Theme.textColor
+                        font.weight: Font.DemiBold
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: Text.AlignVCenter
+                    }
                 }
             }
         }
 
-        Kirigami.PlaceholderMessage {
+        EmptyStateCard {
+            iconName: "network-offline"
+            title: i18nd("kdeconnect-app", "This device is not reachable")
             visible: root.currentDevice && !root.currentDevice.isReachable
-            text: i18nd("kdeconnect-app", "This device is not reachable")
             anchors.centerIn: parent
+            anchors.verticalCenterOffset: 40
+            width: Math.min(parent.width - 32, 380)
         }
     }
 

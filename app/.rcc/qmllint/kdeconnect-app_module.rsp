@@ -1,0 +1,14 @@
+-I
+/home/hoid/lp/apexis-connect/app
+-I
+/home/hoid/lp/apexis-connect/bin/org/kde/kdeconnect/app
+-I
+/home/hoid/lp/apexis-connect/bin
+-I
+/usr/lib/qt6/qml
+--resource
+/home/hoid/lp/apexis-connect/app/.qt/rcc/qmake_org_kde_kdeconnect_app.qrc
+--resource
+/home/hoid/lp/apexis-connect/app/.qt/rcc/kdeconnect-app_raw_qml_0.qrc
+--module
+org.kde.kdeconnect.app

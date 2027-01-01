@@ -1,0 +1,1239 @@
+{
+    "classes": [
+        {
+            "className": "DaemonDbusInterface",
+            "lineNumber": 36,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 39,
+                    "name": "customDevices",
+                    "notify": "customDevicesChangedProxy",
+                    "override": false,
+                    "read": "customDevices",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setCustomDevices"
+                }
+            ],
+            "qualifiedClassName": "DaemonDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 46,
+                    "name": "customDevicesChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDaemonInterface"
+                }
+            ]
+        },
+        {
+            "className": "DeviceDbusInterface",
+            "lineNumber": 49,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 7,
+                    "isConst": true,
+                    "lineNumber": 71,
+                    "name": "id",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "plugin",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "method",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 72,
+                    "name": "pluginCall",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 53,
+                    "name": "type",
+                    "notify": "typeChangedProxy",
+                    "override": false,
+                    "read": "type",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 54,
+                    "name": "name",
+                    "notify": "nameChangedProxy",
+                    "override": false,
+                    "read": "name",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 55,
+                    "name": "iconName",
+                    "notify": "typeChangedProxy",
+                    "override": false,
+                    "read": "iconName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 56,
+                    "name": "verificationKey",
+                    "notify": "pairStateChangedProxy",
+                    "override": false,
+                    "read": "verificationKey",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 57,
+                    "name": "statusIconName",
+                    "notify": "typeChangedProxy",
+                    "override": false,
+                    "read": "statusIconName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 58,
+                    "name": "isReachable",
+                    "notify": "reachableChangedProxy",
+                    "override": false,
+                    "read": "isReachable",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "lineNumber": 59,
+                    "name": "reachableAddresses",
+                    "notify": "linksChangedProxy",
+                    "override": false,
+                    "read": "reachableAddresses",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "lineNumber": 60,
+                    "name": "activeProviderNames",
+                    "notify": "linksChangedProxy",
+                    "override": false,
+                    "read": "activeProviderNames",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "lineNumber": 61,
+                    "name": "connectionDescription",
+                    "notify": "linksChangedProxy",
+                    "override": false,
+                    "read": "connectionDescription",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "lineNumber": 62,
+                    "name": "isPaired",
+                    "notify": "pairStateChangedProxy",
+                    "override": false,
+                    "read": "isPaired",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "lineNumber": 63,
+                    "name": "isPairRequested",
+                    "notify": "pairStateChangedProxy",
+                    "override": false,
+                    "read": "isPairRequested",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "lineNumber": 64,
+                    "name": "isPairRequestedByPeer",
+                    "notify": "pairStateChangedProxy",
+                    "override": false,
+                    "read": "isPairRequestedByPeer",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "lineNumber": 65,
+                    "name": "pairState",
+                    "notify": "pairStateChangedProxy",
+                    "override": false,
+                    "read": "pairState",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 13,
+                    "lineNumber": 66,
+                    "name": "supportedPlugins",
+                    "notify": "pluginsChangedProxy",
+                    "override": false,
+                    "read": "supportedPlugins",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "DeviceDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 75,
+                    "name": "nameChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "type",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 76,
+                    "name": "typeChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 77,
+                    "name": "statusIconNameChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 78,
+                    "name": "linksChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 79,
+                    "name": "pluginsChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pairState",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 80,
+                    "name": "pairStateChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "reachable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 81,
+                    "name": "reachableChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceInterface"
+                }
+            ]
+        },
+        {
+            "className": "BatteryDbusInterface",
+            "lineNumber": 87,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 90,
+                    "name": "charge",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "charge",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 91,
+                    "name": "isCharging",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "isCharging",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 92,
+                    "name": "hasBattery",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "hasBattery",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 93,
+                    "name": "iconName",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "iconName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "BatteryDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "isCharging",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "charge",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 98,
+                    "name": "refreshedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceBatteryInterface"
+                }
+            ]
+        },
+        {
+            "className": "ConnectivityReportDbusInterface",
+            "lineNumber": 101,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 104,
+                    "name": "cellularNetworkType",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "cellularNetworkType",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 105,
+                    "name": "cellularNetworkStrength",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "cellularNetworkStrength",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 106,
+                    "name": "iconName",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "iconName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 107,
+                    "name": "subscriptionsJson",
+                    "notify": "refreshedProxy",
+                    "override": false,
+                    "read": "subscriptionsJson",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "ConnectivityReportDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cellularNetworkType",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "cellularNetworkStrength",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 112,
+                    "name": "refreshedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceConnectivity_reportInterface"
+                }
+            ]
+        },
+        {
+            "className": "DeviceNotificationsDbusInterface",
+            "lineNumber": 115,
+            "object": true,
+            "qualifiedClassName": "DeviceNotificationsDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceNotificationsInterface"
+                }
+            ]
+        },
+        {
+            "className": "NotificationDbusInterface",
+            "lineNumber": 122,
+            "object": true,
+            "qualifiedClassName": "NotificationDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceNotificationsNotificationInterface"
+                }
+            ]
+        },
+        {
+            "className": "DeviceConversationsDbusInterface",
+            "lineNumber": 137,
+            "object": true,
+            "qualifiedClassName": "DeviceConversationsDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceConversationsInterface"
+                }
+            ]
+        },
+        {
+            "className": "SftpDbusInterface",
+            "lineNumber": 144,
+            "object": true,
+            "qualifiedClassName": "SftpDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceSftpInterface"
+                }
+            ]
+        },
+        {
+            "className": "MprisDbusInterface",
+            "lineNumber": 151,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 155,
+                    "name": "isPlaying",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "isPlaying",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 156,
+                    "name": "rate",
+                    "notify": "rateChangedProxy",
+                    "override": false,
+                    "read": "rate",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 157,
+                    "name": "length",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "length",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 158,
+                    "name": "title",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "title",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 159,
+                    "name": "artist",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "artist",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 160,
+                    "name": "album",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "album",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "lineNumber": 161,
+                    "name": "localAlbumArtUrl",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "localAlbumArtUrl",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "lineNumber": 163,
+                    "name": "playerList",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "playerList",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "lineNumber": 164,
+                    "name": "volume",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "volume",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setVolume"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "lineNumber": 165,
+                    "name": "position",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "position",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setPosition"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "lineNumber": 166,
+                    "name": "canSeek",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "canSeek",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "lineNumber": 167,
+                    "name": "canFastForward",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "canFastForward",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "lineNumber": 168,
+                    "name": "canRewind",
+                    "notify": "propertiesChangedProxy",
+                    "override": false,
+                    "read": "canRewind",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "MprisDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 173,
+                    "name": "propertiesChangedProxy",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "rate",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 174,
+                    "name": "rateChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceMprisremoteInterface"
+                }
+            ]
+        },
+        {
+            "className": "RemoteControlDbusInterface",
+            "lineNumber": 177,
+            "object": true,
+            "qualifiedClassName": "RemoteControlDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceRemotecontrolInterface"
+                }
+            ]
+        },
+        {
+            "className": "LockDeviceDbusInterface",
+            "lineNumber": 184,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 187,
+                    "name": "isLocked",
+                    "notify": "lockedChangedProxy",
+                    "override": false,
+                    "read": "isLocked",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setIsLocked"
+                }
+            ],
+            "qualifiedClassName": "LockDeviceDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "isLocked",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 192,
+                    "name": "lockedChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceLockdeviceInterface"
+                }
+            ]
+        },
+        {
+            "className": "FindMyPhoneDeviceDbusInterface",
+            "lineNumber": 195,
+            "object": true,
+            "qualifiedClassName": "FindMyPhoneDeviceDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceFindmyphoneInterface"
+                }
+            ]
+        },
+        {
+            "className": "RemoteCommandsDbusInterface",
+            "lineNumber": 202,
+            "object": true,
+            "properties": [
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 206,
+                    "name": "deviceId",
+                    "override": false,
+                    "read": "deviceId",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 207,
+                    "name": "canAddCommand",
+                    "override": false,
+                    "read": "canAddCommand",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "RemoteCommandsDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceRemotecommandsInterface"
+                }
+            ]
+        },
+        {
+            "className": "RemoteKeyboardDbusInterface",
+            "lineNumber": 212,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 215,
+                    "name": "remoteState",
+                    "notify": "remoteStateChangedProxy",
+                    "override": false,
+                    "read": "remoteState",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "RemoteKeyboardDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "state",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 219,
+                    "name": "remoteStateChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceRemotekeyboardInterface"
+                }
+            ]
+        },
+        {
+            "className": "SmsDbusInterface",
+            "lineNumber": 222,
+            "object": true,
+            "qualifiedClassName": "SmsDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceSmsInterface"
+                }
+            ]
+        },
+        {
+            "className": "ShareDbusInterface",
+            "lineNumber": 229,
+            "object": true,
+            "qualifiedClassName": "ShareDbusInterface",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceShareInterface"
+                }
+            ]
+        },
+        {
+            "className": "RemoteSystemVolumeDbusInterface",
+            "lineNumber": 236,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 240,
+                    "name": "sinks",
+                    "notify": "sinksChangedProxy",
+                    "override": false,
+                    "read": "sinks",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QByteArray",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 241,
+                    "name": "deviceId",
+                    "override": false,
+                    "read": "deviceId",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "RemoteSystemVolumeDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 245,
+                    "name": "sinksChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceRemotesystemvolumeInterface"
+                }
+            ]
+        },
+        {
+            "className": "VirtualmonitorDbusInterface",
+            "lineNumber": 248,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 251,
+                    "name": "active",
+                    "notify": "activeChanged",
+                    "override": false,
+                    "read": "active",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "VirtualmonitorDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 255,
+                    "name": "activeChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceVirtualmonitorInterface"
+                }
+            ]
+        },
+        {
+            "className": "ClipboardDbusInterface",
+            "lineNumber": 258,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 261,
+                    "name": "isAutoShareDisabled",
+                    "notify": "autoShareDisabledChangedProxy",
+                    "override": false,
+                    "read": "isAutoShareDisabled",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "ClipboardDbusInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "b",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 265,
+                    "name": "autoShareDisabledChangedProxy",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "OrgKdeKdeconnectDeviceClipboardInterface"
+                }
+            ]
+        }
+    ],
+    "inputFile": "dbusinterfaces.h",
+    "outputRevision": 69
+}

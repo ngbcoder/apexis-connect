@@ -1,0 +1,573 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "D-Bus Interface",
+                    "value": "org.kde.kdeconnect.device"
+                }
+            ],
+            "className": "Device",
+            "lineNumber": 22,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 20,
+                    "isConst": true,
+                    "lineNumber": 75,
+                    "name": "verificationKey",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 21,
+                    "isConst": true,
+                    "lineNumber": 76,
+                    "name": "encryptionInfo",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 22,
+                    "isConst": true,
+                    "lineNumber": 87,
+                    "name": "pairStateAsInt",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 23,
+                    "isConst": true,
+                    "lineNumber": 88,
+                    "name": "isPaired",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 24,
+                    "isConst": true,
+                    "lineNumber": 89,
+                    "name": "isPairRequested",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 25,
+                    "isConst": true,
+                    "lineNumber": 90,
+                    "name": "isPairRequestedByPeer",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 26,
+                    "isConst": true,
+                    "lineNumber": 97,
+                    "name": "loadedPlugins",
+                    "returnType": "QStringList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 27,
+                    "isConst": true,
+                    "lineNumber": 98,
+                    "name": "hasPlugin",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 28,
+                    "isConst": true,
+                    "lineNumber": 100,
+                    "name": "pluginsConfigFile",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pluginName",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 29,
+                    "lineNumber": 103,
+                    "name": "setPluginEnabled",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pluginName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 30,
+                    "isConst": true,
+                    "lineNumber": 104,
+                    "name": "isPluginEnabled",
+                    "returnType": "bool"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 26,
+                    "name": "type",
+                    "notify": "typeChanged",
+                    "override": false,
+                    "read": "typeAsString",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 27,
+                    "name": "name",
+                    "notify": "nameChanged",
+                    "override": false,
+                    "read": "name",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 28,
+                    "name": "iconName",
+                    "notify": "typeChanged",
+                    "override": false,
+                    "read": "iconName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 29,
+                    "name": "verificationKey",
+                    "notify": "pairStateChanged",
+                    "override": false,
+                    "read": "verificationKey",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 30,
+                    "name": "statusIconName",
+                    "notify": "typeChanged",
+                    "override": false,
+                    "read": "statusIconName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 31,
+                    "name": "isReachable",
+                    "notify": "reachableChanged",
+                    "override": false,
+                    "read": "isReachable",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "lineNumber": 32,
+                    "name": "reachableAddresses",
+                    "notify": "linksChanged",
+                    "override": false,
+                    "read": "reachableAddresses",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "lineNumber": 33,
+                    "name": "activeProviderNames",
+                    "notify": "linksChanged",
+                    "override": false,
+                    "read": "activeProviderNames",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "lineNumber": 34,
+                    "name": "connectionDescription",
+                    "notify": "linksChanged",
+                    "override": false,
+                    "read": "connectionDescription",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "lineNumber": 35,
+                    "name": "isPaired",
+                    "notify": "pairStateChanged",
+                    "override": false,
+                    "read": "isPaired",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "lineNumber": 36,
+                    "name": "isPairRequested",
+                    "notify": "pairStateChanged",
+                    "override": false,
+                    "read": "isPairRequested",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "lineNumber": 37,
+                    "name": "isPairRequestedByPeer",
+                    "notify": "pairStateChanged",
+                    "override": false,
+                    "read": "isPairRequestedByPeer",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "lineNumber": 38,
+                    "name": "pairState",
+                    "notify": "pairStateChanged",
+                    "override": false,
+                    "read": "pairStateAsInt",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 13,
+                    "lineNumber": 39,
+                    "name": "supportedPlugins",
+                    "notify": "pluginsChanged",
+                    "override": false,
+                    "read": "supportedPlugins",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "Device",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 137,
+                    "name": "pluginsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 138,
+                    "name": "linksChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "reachable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 139,
+                    "name": "reachableChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pairState",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 140,
+                    "name": "pairStateChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "error",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 141,
+                    "name": "pairingFailed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 142,
+                    "name": "nameChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "type",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 143,
+                    "name": "typeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 145,
+                    "name": "statusIconNameChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 119,
+                    "name": "requestPairing",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 9,
+                    "lineNumber": 120,
+                    "name": "unpair",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 10,
+                    "lineNumber": 121,
+                    "name": "reloadPlugins",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 11,
+                    "lineNumber": 123,
+                    "name": "acceptPairing",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "lineNumber": 124,
+                    "name": "cancelPairing",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pluginName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 126,
+                    "name": "pluginIconName",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "np",
+                            "type": "NetworkPacket"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 128,
+                    "name": "privateReceivedPacket",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "o",
+                            "type": "QObject*"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 129,
+                    "name": "linkDestroyed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 131,
+                    "name": "pairingHandler_incomingPairRequest",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "errorMessage",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 132,
+                    "name": "pairingHandler_pairingFailed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 18,
+                    "lineNumber": 133,
+                    "name": "pairingHandler_pairingSuccessful",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 134,
+                    "name": "pairingHandler_unpaired",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "device.h",
+    "outputRevision": 69
+}

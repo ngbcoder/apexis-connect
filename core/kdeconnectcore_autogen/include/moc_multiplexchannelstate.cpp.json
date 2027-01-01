@@ -1,0 +1,68 @@
+{
+    "classes": [
+        {
+            "className": "MultiplexChannelState",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "MultiplexChannelState",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 64,
+                    "name": "writeAvailable",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 68,
+                    "name": "readAvailable",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 72,
+                    "name": "readyRead",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "amount",
+                            "type": "qint64"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 76,
+                    "name": "bytesWritten",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 80,
+                    "name": "requestClose",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 84,
+                    "name": "disconnected",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "multiplexchannelstate.h",
+    "outputRevision": 69
+}

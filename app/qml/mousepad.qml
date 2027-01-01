@@ -205,32 +205,55 @@ Kirigami.Page
 
         RowLayout {
             Layout.fillWidth: true
+            Layout.margins: 12
+            spacing: 10
 
             Button {
                 id: leftClickButton
                 Layout.fillWidth: true
+                Layout.preferredHeight: 48
                 icon.name: "input-mouse-click-left"
                 Accessible.name: i18nc("@action:button accessible", "Left Click")
                 KeyNavigation.right: middleClickButton
                 KeyNavigation.up: lockButton
                 onClicked: mousepad.pluginInterface.sendCommand({"singleclick": true});
+                background: Rectangle {
+                    radius: 14
+                    color: parent.hovered ? Qt.rgba(21/255, 101/255, 192/255, 0.16) : Kirigami.Theme.alternateBackgroundColor
+                    border.width: 1
+                    border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.1)
+                }
             }
             Button {
                 id: middleClickButton
                 Layout.fillWidth: true
+                Layout.preferredHeight: 48
                 icon.name: "input-mouse-click-middle"
                 Accessible.name: i18nc("@action:button accessible", "Middle Click")
                 KeyNavigation.right: rightClickButton
                 KeyNavigation.up: lockButton
                 onClicked: mousepad.pluginInterface.sendCommand({"middleclick": true});
+                background: Rectangle {
+                    radius: 14
+                    color: parent.hovered ? Qt.rgba(21/255, 101/255, 192/255, 0.16) : Kirigami.Theme.alternateBackgroundColor
+                    border.width: 1
+                    border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.1)
+                }
             }
             Button {
                 id: rightClickButton
                 Layout.fillWidth: true
+                Layout.preferredHeight: 48
                 icon.name: "input-mouse-click-right"
                 Accessible.name: i18nc("@action:button accessible", "Right Click")
                 KeyNavigation.up: lockButton
                 onClicked: mousepad.pluginInterface.sendCommand({"rightclick": true});
+                background: Rectangle {
+                    radius: 14
+                    color: parent.hovered ? Qt.rgba(21/255, 101/255, 192/255, 0.16) : Kirigami.Theme.alternateBackgroundColor
+                    border.width: 1
+                    border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.1)
+                }
             }
         }
     }

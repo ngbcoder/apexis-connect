@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "LoopbackDeviceLink",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "LoopbackDeviceLink",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "DeviceLink"
+                }
+            ]
+        }
+    ],
+    "inputFile": "loopbackdevicelink.h",
+    "outputRevision": 69
+}

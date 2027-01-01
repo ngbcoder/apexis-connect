@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "BluetoothUploadJob",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "BluetoothUploadJob",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 40,
+                    "name": "writeSome",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bluetoothuploadjob.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "Server",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "Server",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 27,
+                    "name": "closed",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QTcpServer"
+                }
+            ]
+        }
+    ],
+    "inputFile": "server.h",
+    "outputRevision": 69
+}

@@ -68,8 +68,14 @@ Item {
             Layout.fillHeight: true
             Layout.minimumWidth: dateLabel.implicitWidth
 
-            color: Qt.tint(Kirigami.Theme.backgroundColor, Qt.alpha(Kirigami.Theme.highlightColor, root.sentByMe ? 0.1 : 0.4))
-            radius: Kirigami.Units.cornerRadius
+            color: root.sentByMe
+                ? Qt.rgba(21/255, 101/255, 192/255, 0.18)
+                : Kirigami.Theme.alternateBackgroundColor
+            radius: 16
+            border.width: 1
+            border.color: root.sentByMe
+                ? Qt.rgba(21/255, 101/255, 192/255, 0.28)
+                : Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
 
             Kirigami.Theme.colorSet: Kirigami.Theme.View
 

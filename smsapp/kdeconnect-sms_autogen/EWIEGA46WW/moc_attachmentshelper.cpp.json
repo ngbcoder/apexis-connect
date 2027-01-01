@@ -1,0 +1,37 @@
+{
+    "classes": [
+        {
+            "className": "AttachmentsHelper",
+            "lineNumber": 13,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "mimetypeString",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "source",
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 23,
+                    "name": "saveAttachment",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "AttachmentsHelper",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "attachmentshelper.h",
+    "outputRevision": 69
+}

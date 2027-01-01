@@ -1,0 +1,12 @@
+-I
+/home/hoid/lp/apexis-connect/bin
+-I
+/home/hoid/lp/apexis-connect/bin/org/kde/kdeconnect/private/findthisdevice
+-I
+/home/hoid/lp/apexis-connect/bin
+-I
+/usr/lib/qt6/qml
+--resource
+/home/hoid/lp/apexis-connect/plugins/findthisdevice/.qt/rcc/qmake_org_kde_kdeconnect_private_findthisdevice.qrc
+--module
+org.kde.kdeconnect.private.findthisdevice

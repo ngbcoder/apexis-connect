@@ -1,0 +1,147 @@
+{
+    "classes": [
+        {
+            "className": "ConversationListModel",
+            "enums": [
+                {
+                    "isClass": false,
+                    "isFlag": false,
+                    "lineNumber": 26,
+                    "name": "Roles",
+                    "values": [
+                        "FromMeRole",
+                        "SenderRole",
+                        "DateRole",
+                        "AddressesRole",
+                        "ConversationIdRole",
+                        "MultitargetRole",
+                        "AttachmentPreview"
+                    ]
+                }
+            ],
+            "lineNumber": 17,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 45,
+                    "name": "refresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "address",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 50,
+                    "name": "createConversationForAddress",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 20,
+                    "name": "deviceId",
+                    "notify": "deviceIdChanged",
+                    "override": false,
+                    "read": "deviceId",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setDeviceId"
+                }
+            ],
+            "qualifiedClassName": "ConversationListModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 60,
+                    "name": "deviceIdChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "msg",
+                            "type": "QDBusVariant"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 53,
+                    "name": "handleCreatedConversation",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "msg",
+                            "type": "QDBusVariant"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 54,
+                    "name": "handleConversationUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "ConversationMessage"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 55,
+                    "name": "createRowFromMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "error",
+                            "type": "QDBusError"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 56,
+                    "name": "printDBusError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 57,
+                    "name": "displayContacts",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QStandardItemModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "conversationlistmodel.h",
+    "outputRevision": 69
+}

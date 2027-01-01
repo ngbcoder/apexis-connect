@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "NotificationServerInfo",
+            "lineNumber": 12,
+            "object": true,
+            "qualifiedClassName": "NotificationServerInfo",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "notificationserverinfo.h",
+    "outputRevision": 69
+}

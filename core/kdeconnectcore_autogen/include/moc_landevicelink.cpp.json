@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "LanDeviceLink",
+            "lineNumber": 23,
+            "object": true,
+            "qualifiedClassName": "LanDeviceLink",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 46,
+                    "name": "dataReceived",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "DeviceLink"
+                }
+            ]
+        }
+    ],
+    "inputFile": "landevicelink.h",
+    "outputRevision": 69
+}

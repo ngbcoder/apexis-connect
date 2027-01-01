@@ -1,0 +1,7 @@
+--resource
+/home/hoid/lp/apexis-connect/declarativeplugin/.qt/rcc/qmake_org_kde_kdeconnect.qrc
+--resource
+/home/hoid/lp/apexis-connect/declarativeplugin/.qt/rcc/kdeconnectdeclarativeplugin_raw_qml_0.qrc
+/qt/qml/org/kde/kdeconnect/DBusProperty.qml
+/qt/qml/org/kde/kdeconnect/PluginChecker.qml
+/qt/qml/org/kde/kdeconnect/RemoteKeyboard.qml

@@ -1,0 +1,185 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'kiokdeconnect.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.12.1)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+#include <QtCore/qplugin.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'kiokdeconnect.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.12.1. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN20KIOPluginForMetaDataE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto KIOPluginForMetaData::qt_create_metaobjectdata<qt_meta_tag_ZN20KIOPluginForMetaDataE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "KIOPluginForMetaData"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<KIOPluginForMetaData, qt_meta_tag_ZN20KIOPluginForMetaDataE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject KIOPluginForMetaData::staticMetaObject = { {
+    QMetaObject::SuperData::link<QObject::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN20KIOPluginForMetaDataE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN20KIOPluginForMetaDataE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN20KIOPluginForMetaDataE_t>.metaTypes,
+    nullptr
+} };
+
+void KIOPluginForMetaData::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<KIOPluginForMetaData *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *KIOPluginForMetaData::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *KIOPluginForMetaData::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN20KIOPluginForMetaDataE_t>.strings))
+        return static_cast<void*>(this);
+    return QObject::qt_metacast(_clname);
+}
+
+int KIOPluginForMetaData::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = QObject::qt_metacall(_c, _id, _a);
+    return _id;
+}
+
+#ifdef QT_MOC_EXPORT_PLUGIN_V2
+static constexpr unsigned char qt_pluginMetaDataV2_KIOPluginForMetaData[] = {
+    0xbf, 
+    // "IID"
+    0x02,  0x78,  0x1c,  'o',  'r',  'g',  '.',  'k', 
+    'd',  'e',  '.',  'k',  'i',  'o',  '.',  's', 
+    'l',  'a',  'v',  'e',  '.',  'k',  'd',  'e', 
+    'c',  'o',  'n',  'n',  'e',  'c',  't', 
+    // "className"
+    0x03,  0x74,  'K',  'I',  'O',  'P',  'l',  'u', 
+    'g',  'i',  'n',  'F',  'o',  'r',  'M',  'e', 
+    't',  'a',  'D',  'a',  't',  'a', 
+    // "MetaData"
+    0x04,  0xa1,  0x71,  'K',  'D',  'E',  '-',  'K', 
+    'I',  'O',  '-',  'P',  'r',  'o',  't',  'o', 
+    'c',  'o',  'l',  's',  0xa1,  0x6a,  'k',  'd', 
+    'e',  'c',  'o',  'n',  'n',  'e',  'c',  't', 
+    0xae,  0x64,  'I',  'c',  'o',  'n',  0x6a,  'k', 
+    'd',  'e',  'c',  'o',  'n',  'n',  'e',  'c', 
+    't',  0x68,  'd',  'e',  'l',  'e',  't',  'i', 
+    'n',  'g',  0xf5,  0x64,  'e',  'x',  'e',  'c', 
+    0x6a,  'k',  'd',  'e',  'c',  'o',  'n',  'n', 
+    'e',  'c',  't',  0x65,  'i',  'n',  'p',  'u', 
+    't',  0x64,  'n',  'o',  'n',  'e',  0x67,  'l', 
+    'i',  'n',  'k',  'i',  'n',  'g',  0xf4,  0x67, 
+    'l',  'i',  's',  't',  'i',  'n',  'g',  0x83, 
+    0x64,  'N',  'a',  'm',  'e',  0x64,  'T',  'y', 
+    'p',  'e',  0x66,  'A',  'c',  'c',  'e',  's', 
+    's',  0x67,  'm',  'a',  'k',  'e',  'd',  'i', 
+    'r',  0xf5,  0x6c,  'm',  'a',  'x',  'I',  'n', 
+    's',  't',  'a',  'n',  'c',  'e',  's',  0x02, 
+    0x66,  'm',  'o',  'v',  'i',  'n',  'g',  0xf5, 
+    0x67,  'o',  'p',  'e',  'n',  'i',  'n',  'g', 
+    0xf5,  0x66,  'o',  'u',  't',  'p',  'u',  't', 
+    0x6a,  'f',  'i',  'l',  'e',  's',  'y',  's', 
+    't',  'e',  'm',  0x68,  'p',  'r',  'o',  't', 
+    'o',  'c',  'o',  'l',  0x6a,  'k',  'd',  'e', 
+    'c',  'o',  'n',  'n',  'e',  'c',  't',  0x67, 
+    'r',  'e',  'a',  'd',  'i',  'n',  'g',  0xf5, 
+    0x67,  'w',  'r',  'i',  't',  'i',  'n',  'g', 
+    0xf5, 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN_V2(KIOPluginForMetaData, KIOPluginForMetaData, qt_pluginMetaDataV2_KIOPluginForMetaData)
+#else
+QT_PLUGIN_METADATA_SECTION
+Q_CONSTINIT static constexpr unsigned char qt_pluginMetaData_KIOPluginForMetaData[] = {
+    'Q', 'T', 'M', 'E', 'T', 'A', 'D', 'A', 'T', 'A', ' ', '!',
+    // metadata version, Qt version, architectural requirements
+    0, QT_VERSION_MAJOR, QT_VERSION_MINOR, qPluginArchRequirements(),
+    0xbf, 
+    // "IID"
+    0x02,  0x78,  0x1c,  'o',  'r',  'g',  '.',  'k', 
+    'd',  'e',  '.',  'k',  'i',  'o',  '.',  's', 
+    'l',  'a',  'v',  'e',  '.',  'k',  'd',  'e', 
+    'c',  'o',  'n',  'n',  'e',  'c',  't', 
+    // "className"
+    0x03,  0x74,  'K',  'I',  'O',  'P',  'l',  'u', 
+    'g',  'i',  'n',  'F',  'o',  'r',  'M',  'e', 
+    't',  'a',  'D',  'a',  't',  'a', 
+    // "MetaData"
+    0x04,  0xa1,  0x71,  'K',  'D',  'E',  '-',  'K', 
+    'I',  'O',  '-',  'P',  'r',  'o',  't',  'o', 
+    'c',  'o',  'l',  's',  0xa1,  0x6a,  'k',  'd', 
+    'e',  'c',  'o',  'n',  'n',  'e',  'c',  't', 
+    0xae,  0x64,  'I',  'c',  'o',  'n',  0x6a,  'k', 
+    'd',  'e',  'c',  'o',  'n',  'n',  'e',  'c', 
+    't',  0x68,  'd',  'e',  'l',  'e',  't',  'i', 
+    'n',  'g',  0xf5,  0x64,  'e',  'x',  'e',  'c', 
+    0x6a,  'k',  'd',  'e',  'c',  'o',  'n',  'n', 
+    'e',  'c',  't',  0x65,  'i',  'n',  'p',  'u', 
+    't',  0x64,  'n',  'o',  'n',  'e',  0x67,  'l', 
+    'i',  'n',  'k',  'i',  'n',  'g',  0xf4,  0x67, 
+    'l',  'i',  's',  't',  'i',  'n',  'g',  0x83, 
+    0x64,  'N',  'a',  'm',  'e',  0x64,  'T',  'y', 
+    'p',  'e',  0x66,  'A',  'c',  'c',  'e',  's', 
+    's',  0x67,  'm',  'a',  'k',  'e',  'd',  'i', 
+    'r',  0xf5,  0x6c,  'm',  'a',  'x',  'I',  'n', 
+    's',  't',  'a',  'n',  'c',  'e',  's',  0x02, 
+    0x66,  'm',  'o',  'v',  'i',  'n',  'g',  0xf5, 
+    0x67,  'o',  'p',  'e',  'n',  'i',  'n',  'g', 
+    0xf5,  0x66,  'o',  'u',  't',  'p',  'u',  't', 
+    0x6a,  'f',  'i',  'l',  'e',  's',  'y',  's', 
+    't',  'e',  'm',  0x68,  'p',  'r',  'o',  't', 
+    'o',  'c',  'o',  'l',  0x6a,  'k',  'd',  'e', 
+    'c',  'o',  'n',  'n',  'e',  'c',  't',  0x67, 
+    'r',  'e',  'a',  'd',  'i',  'n',  'g',  0xf5, 
+    0x67,  'w',  'r',  'i',  't',  'i',  'n',  'g', 
+    0xf5, 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN(KIOPluginForMetaData, KIOPluginForMetaData)
+#endif  // QT_MOC_EXPORT_PLUGIN_V2
+
+QT_WARNING_POP

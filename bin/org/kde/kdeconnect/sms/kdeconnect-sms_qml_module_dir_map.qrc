@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/org/kde/kdeconnect/sms">/home/hoid/lp/apexis-connect/bin/org/kde/kdeconnect/sms</file>
+
+  </qresource>
+</RCC>

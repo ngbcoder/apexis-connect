@@ -1,0 +1,154 @@
+{
+    "classes": [
+        {
+            "className": "LanLinkProvider",
+            "lineNumber": 25,
+            "object": true,
+            "qualifiedClassName": "LanLinkProvider",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 86,
+                    "name": "onNetworkChange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "oldPtr",
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 87,
+                    "name": "onLinkDestroyed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 88,
+                    "name": "onStart",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 89,
+                    "name": "onStop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "socket",
+                            "type": "QSslSocket*"
+                        },
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "protocolVersion",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 90,
+                    "name": "tcpSocketConnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "socket",
+                            "type": "QSslSocket*"
+                        },
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "protocolVersion",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 91,
+                    "name": "encrypted",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "address",
+                            "type": "QHostAddress"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 92,
+                    "name": "recoverConnectionError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 95,
+                    "name": "udpBroadcastReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 96,
+                    "name": "newTcpConnection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "lineNumber": 97,
+                    "name": "tcpPacketReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "errors",
+                            "type": "QList<QSslError>"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 98,
+                    "name": "sslErrors",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 99,
+                    "name": "debouncedOnNetworkChange",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "LinkProvider"
+                }
+            ]
+        }
+    ],
+    "inputFile": "lanlinkprovider.h",
+    "outputRevision": 69
+}

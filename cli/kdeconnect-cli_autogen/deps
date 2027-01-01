@@ -1,0 +1,4 @@
+kdeconnect-cli_autogen/timestamp: \
+	/home/hoid/lp/apexis-connect/cli/CMakeLists.txt \
+	/home/hoid/lp/apexis-connect/cli/kdeconnect-cli.cpp \
+	/usr/bin/cmake

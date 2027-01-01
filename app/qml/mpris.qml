@@ -61,16 +61,20 @@ Kirigami.Page
         }
     }
 
-    Kirigami.PlaceholderMessage {
+    EmptyStateCard {
         id: noPlayersText
-        text: i18nd("kdeconnect-app", "No players available")
+        iconName: "multimedia-player"
+        title: i18nd("kdeconnect-app", "No players available")
         anchors.centerIn: parent
+        width: Math.min(parent.width - 32, 340)
         visible: pluginInterface.playerList.length == 0
     }
 
     ColumnLayout
     {
         anchors.fill: parent
+        anchors.margins: 16
+        spacing: 12
         visible: !noPlayersText.visible
 
         Component.onCompleted: {
@@ -79,11 +83,22 @@ Kirigami.Page
 
         Item { Layout.fillHeight: true }
 
-        Item {
+        Rectangle {
             Layout.alignment: Qt.AlignHCenter | Qt.AlignTop
             Layout.preferredHeight: 240
             Layout.preferredWidth: 240
-            width: 240; height: 240
+            radius: 16
+            color: Kirigami.Theme.alternateBackgroundColor
+            border.width: 1
+            border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
+
+            IconBadge {
+                anchors.centerIn: parent
+                iconName: "multimedia-player"
+                badgeSize: 72
+                visible: !albumArt.visible
+            }
+
             Image {
                 id: albumArt
                 anchors.centerIn: parent

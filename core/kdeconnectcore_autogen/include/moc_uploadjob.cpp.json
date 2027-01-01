@@ -1,0 +1,61 @@
+{
+    "classes": [
+        {
+            "className": "UploadJob",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "UploadJob",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 41,
+                    "name": "uploadNextPacket",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "bytes",
+                            "type": "qint64"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 42,
+                    "name": "encryptedBytesWritten",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 43,
+                    "name": "aboutToClose",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 44,
+                    "name": "finishWithoutTransfer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 45,
+                    "name": "inputOpenFailed",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KJob"
+                }
+            ]
+        }
+    ],
+    "inputFile": "uploadjob.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,59 @@
+{
+    "classes": [
+        {
+            "className": "OpenConfig",
+            "lineNumber": 13,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pluginName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 18,
+                    "name": "openConfiguration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 18,
+                    "name": "openConfiguration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 18,
+                    "name": "openConfiguration",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "OpenConfig",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "openconfig.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,37 @@
+{
+    "classes": [
+        {
+            "className": "DevicesPluginFilterProxyModel",
+            "lineNumber": 16,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 19,
+                    "name": "pluginFilter",
+                    "override": false,
+                    "read": "pluginFilter",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setPluginFilter"
+                }
+            ],
+            "qualifiedClassName": "DevicesPluginFilterProxyModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "DevicesSortProxyModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "devicespluginfilterproxymodel.h",
+    "outputRevision": 69
+}

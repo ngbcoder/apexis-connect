@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/org/kde/kdeconnect/private/findthisdevice">/home/hoid/lp/apexis-connect/bin/org/kde/kdeconnect/private/findthisdevice</file>
+
+  </qresource>
+</RCC>

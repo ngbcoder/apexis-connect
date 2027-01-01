@@ -1,0 +1,62 @@
+{
+    "classes": [
+        {
+            "className": "AttachmentInfo",
+            "gadget": true,
+            "lineNumber": 16,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 19,
+                    "name": "partID",
+                    "override": false,
+                    "read": "partID",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qint64",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 20,
+                    "name": "mimeType",
+                    "override": false,
+                    "read": "mimeType",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 21,
+                    "name": "uniqueIdentifier",
+                    "override": false,
+                    "read": "uniqueIdentifier",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "AttachmentInfo"
+        }
+    ],
+    "inputFile": "attachmentinfo.h",
+    "outputRevision": 69
+}

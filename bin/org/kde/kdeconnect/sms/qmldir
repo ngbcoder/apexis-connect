@@ -1,0 +1,13 @@
+module org.kde.kdeconnect.sms
+export 254.254
+typeinfo kdeconnect-sms.qmltypes
+prefer :/qt/qml/org/kde/kdeconnect/sms/
+Main 254.0 Main.qml
+ConversationList 254.0 ConversationList.qml
+ConversationDisplay 254.0 ConversationDisplay.qml
+ChatMessage 254.0 ChatMessage.qml
+MessageAttachments 254.0 MessageAttachments.qml
+AttachmentViewer 254.0 AttachmentViewer.qml
+SendingArea 254.0 SendingArea.qml
+depends QtQuick
+

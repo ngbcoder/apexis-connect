@@ -1,0 +1,77 @@
+{
+    "classes": [
+        {
+            "className": "ConversationsSortFilterProxyModel",
+            "interfaces": [
+                [
+                    {
+                        "className": "QQmlParserStatus",
+                        "id": "\"org.qt-project.Qt.QQmlParserStatus\""
+                    }
+                ]
+            ],
+            "lineNumber": 17,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "role",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 43,
+                    "name": "setConversationsFilterRole",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "address",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 49,
+                    "name": "doesAddressExists",
+                    "returnType": "bool"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 21,
+                    "name": "sortOrder",
+                    "override": false,
+                    "read": "sortOrder",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "Qt::SortOrder",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setSortOrder"
+                }
+            ],
+            "qualifiedClassName": "ConversationsSortFilterProxyModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSortFilterProxyModel"
+                },
+                {
+                    "access": "public",
+                    "name": "QQmlParserStatus"
+                }
+            ]
+        }
+    ],
+    "inputFile": "conversationssortfilterproxymodel.h",
+    "outputRevision": 69
+}

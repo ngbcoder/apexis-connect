@@ -46,6 +46,11 @@ ecm_target_qml_sources(kdeconnect-app SOURCES
     qml/Settings.qml
     qml/WelcomePage.qml
     qml/NotificationPanel.qml
+    qml/HeroHeader.qml
+    qml/IconBadge.qml
+    qml/SectionLabel.qml
+    qml/StatusBannerCard.qml
+    qml/EmptyStateCard.qml
 )
 
 target_link_libraries(kdeconnect-app PRIVATE

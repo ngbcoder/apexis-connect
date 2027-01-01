@@ -1,0 +1,2394 @@
+[
+    {
+        "classes": [
+            {
+                "className": "BluetoothLinkProvider",
+                "lineNumber": 16,
+                "object": true,
+                "qualifiedClassName": "BluetoothLinkProvider",
+                "slots": [
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "link",
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 59,
+                        "name": "onNewDeviceLink",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "LinkProvider"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "bluetoothlinkprovider.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Discoverer",
+                "lineNumber": 26,
+                "object": true,
+                "qualifiedClassName": "MdnshWrapper::Discoverer",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "service",
+                                "type": "MdnshWrapper::Discoverer::MdnsService"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 50,
+                        "name": "serviceFound",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            },
+            {
+                "className": "Announcer",
+                "lineNumber": 66,
+                "object": true,
+                "qualifiedClassName": "MdnshWrapper::Announcer",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "service",
+                                "type": "MdnshWrapper::Discoverer::MdnsService"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 101,
+                        "name": "responseReceived",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 105,
+                        "name": "onNetworkChange",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "mdnsh_wrapper.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "AvahiDiscovery",
+                "lineNumber": 29,
+                "object": true,
+                "qualifiedClassName": "AvahiDiscovery",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    },
+                    {
+                        "access": "public",
+                        "name": "MdnsDiscovery"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "avahidiscovery.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "BluetoothDeviceLink",
+                "lineNumber": 21,
+                "object": true,
+                "qualifiedClassName": "BluetoothDeviceLink",
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 0,
+                        "lineNumber": 41,
+                        "name": "dataReceived",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "DeviceLink"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "bluetoothdevicelink.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "BluetoothLinkProviderImpl",
+                "lineNumber": 26,
+                "object": true,
+                "qualifiedClassName": "BluetoothLinkProviderImpl",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 54,
+                        "name": "connectionReceived",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 36,
+                        "name": "onNetworkChange",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 37,
+                        "name": "onStart",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "lineNumber": 38,
+                        "name": "onStop",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "oldPtr",
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 39,
+                        "name": "onLinkDestroyed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "lineNumber": 40,
+                        "name": "onStartDiscovery",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "lineNumber": 41,
+                        "name": "connectError",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "peerAddress",
+                                "type": "QBluetoothAddress"
+                            },
+                            {
+                                "name": "socket",
+                                "type": "MultiplexChannel*"
+                            }
+                        ],
+                        "index": 7,
+                        "lineNumber": 44,
+                        "name": "socketDisconnected",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 8,
+                        "lineNumber": 46,
+                        "name": "serverNewConnection",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "peerAddress",
+                                "type": "QBluetoothAddress"
+                            },
+                            {
+                                "name": "socket",
+                                "type": "QSharedPointer<MultiplexChannel>"
+                            }
+                        ],
+                        "index": 9,
+                        "lineNumber": 47,
+                        "name": "serverDataReceived",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "socket",
+                                "type": "QPointer<QBluetoothSocket>"
+                            }
+                        ],
+                        "index": 10,
+                        "lineNumber": 48,
+                        "name": "clientConnected",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "peerAddress",
+                                "type": "QBluetoothAddress"
+                            },
+                            {
+                                "name": "socket",
+                                "type": "QSharedPointer<MultiplexChannel>"
+                            }
+                        ],
+                        "index": 11,
+                        "lineNumber": 49,
+                        "name": "clientIdentityReceived",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "info",
+                                "type": "QBluetoothServiceInfo"
+                            }
+                        ],
+                        "index": 12,
+                        "lineNumber": 51,
+                        "name": "serviceDiscovered",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "bluetoothlinkproviderimpl.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "BluetoothUploadJob",
+                "lineNumber": 22,
+                "object": true,
+                "qualifiedClassName": "BluetoothUploadJob",
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 0,
+                        "lineNumber": 40,
+                        "name": "writeSome",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "bluetoothuploadjob.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "CompositeFileTransferJob",
+                "lineNumber": 17,
+                "object": true,
+                "qualifiedClassName": "CompositeFileTransferJob",
+                "slots": [
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "job",
+                                "type": "KJob*"
+                            },
+                            {
+                                "name": "unit",
+                                "type": "KJob::Unit"
+                            },
+                            {
+                                "name": "amount",
+                                "type": "qulonglong"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 32,
+                        "name": "slotProcessedAmount",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "job",
+                                "type": "KJob*"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 33,
+                        "name": "slotResult",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 2,
+                        "lineNumber": 34,
+                        "name": "startNextSubJob",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "KCompositeJob"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "compositefiletransferjob.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "CompositeUploadJob",
+                "lineNumber": 18,
+                "object": true,
+                "qualifiedClassName": "CompositeUploadJob",
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 0,
+                        "lineNumber": 76,
+                        "name": "newConnection",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 1,
+                        "lineNumber": 77,
+                        "name": "timeoutTriggered",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "job",
+                                "type": "KJob*"
+                            },
+                            {
+                                "name": "unit",
+                                "type": "KJob::Unit"
+                            },
+                            {
+                                "name": "amount",
+                                "type": "qulonglong"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 78,
+                        "name": "slotProcessedAmount",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "job",
+                                "type": "KJob*"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 79,
+                        "name": "slotResult",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 4,
+                        "lineNumber": 80,
+                        "name": "startNextSubJob",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 5,
+                        "lineNumber": 81,
+                        "name": "sendUpdatePacket",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "KCompositeJob"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "compositeuploadjob.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "ConnectionMultiplexer",
+                "lineNumber": 28,
+                "object": true,
+                "qualifiedClassName": "ConnectionMultiplexer",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "connectionmultiplexer.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "D-Bus Interface",
+                        "value": "org.kde.kdeconnect.daemon"
+                    }
+                ],
+                "className": "Daemon",
+                "lineNumber": 23,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 24,
+                        "isConst": true,
+                        "lineNumber": 52,
+                        "name": "selfId",
+                        "returnType": "QString"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 27,
+                        "name": "pairingRequests",
+                        "notify": "pairingRequestsChanged",
+                        "override": false,
+                        "read": "pairingRequests",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QStringList",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 28,
+                        "name": "customDevices",
+                        "notify": "customDevicesChanged",
+                        "override": false,
+                        "read": "customDevices",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QStringList",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setCustomDevices"
+                    }
+                ],
+                "qualifiedClassName": "Daemon",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 77,
+                        "name": "deviceAdded",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 78,
+                        "name": "deviceRemoved",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "isVisible",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 79,
+                        "name": "deviceVisibilityChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "lineNumber": 80,
+                        "name": "deviceListChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "announcedName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 81,
+                        "name": "announcedNameChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "lineNumber": 82,
+                        "name": "pairingRequestsChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "linkProviders",
+                                "type": "QStringList"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 83,
+                        "name": "linkProvidersChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "customDevices",
+                                "type": "QStringList"
+                            }
+                        ],
+                        "index": 7,
+                        "lineNumber": 84,
+                        "name": "customDevicesChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 8,
+                        "lineNumber": 55,
+                        "name": "forceOnNetworkChange",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 9,
+                        "lineNumber": 58,
+                        "name": "announcedName",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 10,
+                        "lineNumber": 59,
+                        "name": "setAnnouncedName",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "onlyReachable",
+                                "type": "bool"
+                            },
+                            {
+                                "name": "onlyPaired",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 11,
+                        "isConst": true,
+                        "lineNumber": 62,
+                        "name": "devices",
+                        "returnType": "QStringList"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "onlyReachable",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 12,
+                        "isCloned": true,
+                        "isConst": true,
+                        "lineNumber": 62,
+                        "name": "devices",
+                        "returnType": "QStringList"
+                    },
+                    {
+                        "access": "public",
+                        "index": 13,
+                        "isCloned": true,
+                        "isConst": true,
+                        "lineNumber": 62,
+                        "name": "devices",
+                        "returnType": "QStringList"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "onlyReachable",
+                                "type": "bool"
+                            },
+                            {
+                                "name": "onlyPaired",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 14,
+                        "isConst": true,
+                        "lineNumber": 64,
+                        "name": "deviceNames",
+                        "returnType": "QMap<QString,QString>"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "onlyReachable",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 15,
+                        "isCloned": true,
+                        "isConst": true,
+                        "lineNumber": 64,
+                        "name": "deviceNames",
+                        "returnType": "QMap<QString,QString>"
+                    },
+                    {
+                        "access": "public",
+                        "index": 16,
+                        "isCloned": true,
+                        "isConst": true,
+                        "lineNumber": 64,
+                        "name": "deviceNames",
+                        "returnType": "QMap<QString,QString>"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 17,
+                        "isConst": true,
+                        "lineNumber": 66,
+                        "name": "deviceIdByName",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "index": 18,
+                        "isConst": true,
+                        "lineNumber": 69,
+                        "name": "linkProviders",
+                        "returnType": "QStringList"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "linkProvider",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "enabled",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 19,
+                        "lineNumber": 72,
+                        "name": "setLinkProviderState",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "eventId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "title",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "text",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "iconName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 20,
+                        "lineNumber": 74,
+                        "name": "sendSimpleNotification",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "dl",
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 21,
+                        "lineNumber": 87,
+                        "name": "onNewDeviceLink",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "deviceInfo",
+                                "type": "DeviceInfo"
+                            }
+                        ],
+                        "index": 22,
+                        "lineNumber": 88,
+                        "name": "onDeviceInfoUpdated",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 23,
+                        "lineNumber": 89,
+                        "name": "onDeviceStatusChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "daemon.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "D-Bus Interface",
+                        "value": "org.kde.kdeconnect.device"
+                    }
+                ],
+                "className": "Device",
+                "lineNumber": 22,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 20,
+                        "isConst": true,
+                        "lineNumber": 75,
+                        "name": "verificationKey",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "index": 21,
+                        "isConst": true,
+                        "lineNumber": 76,
+                        "name": "encryptionInfo",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "index": 22,
+                        "isConst": true,
+                        "lineNumber": 87,
+                        "name": "pairStateAsInt",
+                        "returnType": "int"
+                    },
+                    {
+                        "access": "public",
+                        "index": 23,
+                        "isConst": true,
+                        "lineNumber": 88,
+                        "name": "isPaired",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 24,
+                        "isConst": true,
+                        "lineNumber": 89,
+                        "name": "isPairRequested",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 25,
+                        "isConst": true,
+                        "lineNumber": 90,
+                        "name": "isPairRequestedByPeer",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 26,
+                        "isConst": true,
+                        "lineNumber": 97,
+                        "name": "loadedPlugins",
+                        "returnType": "QStringList"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 27,
+                        "isConst": true,
+                        "lineNumber": 98,
+                        "name": "hasPlugin",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 28,
+                        "isConst": true,
+                        "lineNumber": 100,
+                        "name": "pluginsConfigFile",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "pluginName",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "enabled",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 29,
+                        "lineNumber": 103,
+                        "name": "setPluginEnabled",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "pluginName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 30,
+                        "isConst": true,
+                        "lineNumber": 104,
+                        "name": "isPluginEnabled",
+                        "returnType": "bool"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 26,
+                        "name": "type",
+                        "notify": "typeChanged",
+                        "override": false,
+                        "read": "typeAsString",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 27,
+                        "name": "name",
+                        "notify": "nameChanged",
+                        "override": false,
+                        "read": "name",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 2,
+                        "lineNumber": 28,
+                        "name": "iconName",
+                        "notify": "typeChanged",
+                        "override": false,
+                        "read": "iconName",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 3,
+                        "lineNumber": 29,
+                        "name": "verificationKey",
+                        "notify": "pairStateChanged",
+                        "override": false,
+                        "read": "verificationKey",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 4,
+                        "lineNumber": 30,
+                        "name": "statusIconName",
+                        "notify": "typeChanged",
+                        "override": false,
+                        "read": "statusIconName",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 5,
+                        "lineNumber": 31,
+                        "name": "isReachable",
+                        "notify": "reachableChanged",
+                        "override": false,
+                        "read": "isReachable",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 6,
+                        "lineNumber": 32,
+                        "name": "reachableAddresses",
+                        "notify": "linksChanged",
+                        "override": false,
+                        "read": "reachableAddresses",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QStringList",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 7,
+                        "lineNumber": 33,
+                        "name": "activeProviderNames",
+                        "notify": "linksChanged",
+                        "override": false,
+                        "read": "activeProviderNames",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QStringList",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 8,
+                        "lineNumber": 34,
+                        "name": "connectionDescription",
+                        "notify": "linksChanged",
+                        "override": false,
+                        "read": "connectionDescription",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 9,
+                        "lineNumber": 35,
+                        "name": "isPaired",
+                        "notify": "pairStateChanged",
+                        "override": false,
+                        "read": "isPaired",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 10,
+                        "lineNumber": 36,
+                        "name": "isPairRequested",
+                        "notify": "pairStateChanged",
+                        "override": false,
+                        "read": "isPairRequested",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 11,
+                        "lineNumber": 37,
+                        "name": "isPairRequestedByPeer",
+                        "notify": "pairStateChanged",
+                        "override": false,
+                        "read": "isPairRequestedByPeer",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 12,
+                        "lineNumber": 38,
+                        "name": "pairState",
+                        "notify": "pairStateChanged",
+                        "override": false,
+                        "read": "pairStateAsInt",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "int",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 13,
+                        "lineNumber": 39,
+                        "name": "supportedPlugins",
+                        "notify": "pluginsChanged",
+                        "override": false,
+                        "read": "supportedPlugins",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QStringList",
+                        "user": false,
+                        "virtual": false
+                    }
+                ],
+                "qualifiedClassName": "Device",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 137,
+                        "name": "pluginsChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 138,
+                        "name": "linksChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "reachable",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 139,
+                        "name": "reachableChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "pairState",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 140,
+                        "name": "pairStateChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "error",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 141,
+                        "name": "pairingFailed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 142,
+                        "name": "nameChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "type",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 143,
+                        "name": "typeChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 7,
+                        "lineNumber": 145,
+                        "name": "statusIconNameChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 8,
+                        "lineNumber": 119,
+                        "name": "requestPairing",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 9,
+                        "lineNumber": 120,
+                        "name": "unpair",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 10,
+                        "lineNumber": 121,
+                        "name": "reloadPlugins",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 11,
+                        "lineNumber": 123,
+                        "name": "acceptPairing",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 12,
+                        "lineNumber": 124,
+                        "name": "cancelPairing",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "pluginName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 13,
+                        "lineNumber": 126,
+                        "name": "pluginIconName",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "np",
+                                "type": "NetworkPacket"
+                            }
+                        ],
+                        "index": 14,
+                        "lineNumber": 128,
+                        "name": "privateReceivedPacket",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "o",
+                                "type": "QObject*"
+                            }
+                        ],
+                        "index": 15,
+                        "lineNumber": 129,
+                        "name": "linkDestroyed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 16,
+                        "lineNumber": 131,
+                        "name": "pairingHandler_incomingPairRequest",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "errorMessage",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 17,
+                        "lineNumber": 132,
+                        "name": "pairingHandler_pairingFailed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 18,
+                        "lineNumber": 133,
+                        "name": "pairingHandler_pairingSuccessful",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 19,
+                        "lineNumber": 134,
+                        "name": "pairingHandler_unpaired",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "device.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "DeviceLink",
+                "lineNumber": 17,
+                "object": true,
+                "qualifiedClassName": "DeviceLink",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "np",
+                                "type": "NetworkPacket"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 55,
+                        "name": "receivedPacket",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "devicelink.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "FileTransferJob",
+                "lineNumber": 28,
+                "object": true,
+                "qualifiedClassName": "FileTransferJob",
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 0,
+                        "lineNumber": 58,
+                        "name": "doStart",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "KJob"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "filetransferjob.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "KdeConnectPlugin",
+                "lineNumber": 20,
+                "object": true,
+                "qualifiedClassName": "KdeConnectPlugin",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "kdeconnectplugin.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "KdeConnectPluginConfig",
+                "lineNumber": 21,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "key",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "value",
+                                "type": "QVariant"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 36,
+                        "name": "set",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "key",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "defaultValue",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 47,
+                        "name": "getString",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "key",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "defaultValue",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 48,
+                        "name": "getBool",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "key",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "defaultValue",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 49,
+                        "name": "getInt",
+                        "returnType": "int"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "key",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "defaultValue",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 7,
+                        "lineNumber": 50,
+                        "name": "getByteArray",
+                        "returnType": "QByteArray"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 25,
+                        "name": "deviceId",
+                        "notify": "deviceIdChanged",
+                        "override": false,
+                        "read": "deviceId",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setDeviceId"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 26,
+                        "name": "pluginName",
+                        "notify": "configChanged",
+                        "override": false,
+                        "read": "pluginName",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setPluginName"
+                    }
+                ],
+                "qualifiedClassName": "KdeConnectPluginConfig",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 64,
+                        "name": "configChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "value",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 65,
+                        "name": "deviceIdChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 2,
+                        "lineNumber": 61,
+                        "name": "slotConfigChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "kdeconnectpluginconfig.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "LanDeviceLink",
+                "lineNumber": 23,
+                "object": true,
+                "qualifiedClassName": "LanDeviceLink",
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 0,
+                        "lineNumber": 46,
+                        "name": "dataReceived",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "DeviceLink"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "landevicelink.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "LanLinkProvider",
+                "lineNumber": 25,
+                "object": true,
+                "qualifiedClassName": "LanLinkProvider",
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 86,
+                        "name": "onNetworkChange",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "oldPtr",
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 87,
+                        "name": "onLinkDestroyed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 88,
+                        "name": "onStart",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "lineNumber": 89,
+                        "name": "onStop",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "socket",
+                                "type": "QSslSocket*"
+                            },
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "protocolVersion",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 90,
+                        "name": "tcpSocketConnected",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "socket",
+                                "type": "QSslSocket*"
+                            },
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "protocolVersion",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 91,
+                        "name": "encrypted",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "address",
+                                "type": "QHostAddress"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 92,
+                        "name": "recoverConnectionError",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 7,
+                        "lineNumber": 95,
+                        "name": "udpBroadcastReceived",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 8,
+                        "lineNumber": 96,
+                        "name": "newTcpConnection",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 9,
+                        "lineNumber": 97,
+                        "name": "tcpPacketReceived",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "errors",
+                                "type": "QList<QSslError>"
+                            }
+                        ],
+                        "index": 10,
+                        "lineNumber": 98,
+                        "name": "sslErrors",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 11,
+                        "lineNumber": 99,
+                        "name": "debouncedOnNetworkChange",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "LinkProvider"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "lanlinkprovider.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "LinkProvider",
+                "lineNumber": 19,
+                "object": true,
+                "qualifiedClassName": "LinkProvider",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 42,
+                        "name": "connectionReceived",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "deviceInfo",
+                                "type": "DeviceInfo"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 44,
+                        "name": "deviceInfoUpdated",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 34,
+                        "name": "onStart",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "lineNumber": 35,
+                        "name": "onStop",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "lineNumber": 36,
+                        "name": "onNetworkChange",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "oldPtr",
+                                "type": "DeviceLink*"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 37,
+                        "name": "onLinkDestroyed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "suspend",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 39,
+                        "name": "suspend",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "linkprovider.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "LoopbackDeviceLink",
+                "lineNumber": 15,
+                "object": true,
+                "qualifiedClassName": "LoopbackDeviceLink",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "DeviceLink"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "loopbackdevicelink.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "LoopbackLinkProvider",
+                "lineNumber": 14,
+                "object": true,
+                "qualifiedClassName": "LoopbackLinkProvider",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "LinkProvider"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "loopbacklinkprovider.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "MdnshDiscovery",
+                "lineNumber": 19,
+                "object": true,
+                "qualifiedClassName": "MdnshDiscovery",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    },
+                    {
+                        "access": "public",
+                        "name": "MdnsDiscovery"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "mdnshdiscovery.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "MultiplexChannel",
+                "lineNumber": 22,
+                "object": true,
+                "qualifiedClassName": "MultiplexChannel",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QIODevice"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "multiplexchannel.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "MultiplexChannelState",
+                "lineNumber": 22,
+                "object": true,
+                "qualifiedClassName": "MultiplexChannelState",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 64,
+                        "name": "writeAvailable",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 68,
+                        "name": "readAvailable",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 72,
+                        "name": "readyRead",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "amount",
+                                "type": "qint64"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 76,
+                        "name": "bytesWritten",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "lineNumber": 80,
+                        "name": "requestClose",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "lineNumber": 84,
+                        "name": "disconnected",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "multiplexchannelstate.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "NotificationServerInfo",
+                "lineNumber": 12,
+                "object": true,
+                "qualifiedClassName": "NotificationServerInfo",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "notificationserverinfo.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "OpenConfig",
+                "lineNumber": 13,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "pluginName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 18,
+                        "name": "openConfiguration",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "deviceId",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "isCloned": true,
+                        "lineNumber": 18,
+                        "name": "openConfiguration",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "isCloned": true,
+                        "lineNumber": 18,
+                        "name": "openConfiguration",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "OpenConfig",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "openconfig.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "PairingHandler",
+                "lineNumber": 16,
+                "object": true,
+                "qualifiedClassName": "PairingHandler",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 40,
+                        "name": "incomingPairRequest",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "errorMessage",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 41,
+                        "name": "pairingFailed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 42,
+                        "name": "pairingSuccessful",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "lineNumber": 43,
+                        "name": "unpaired",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "lineNumber": 34,
+                        "name": "requestPairing",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "lineNumber": 35,
+                        "name": "acceptPairing",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "lineNumber": 36,
+                        "name": "cancelPairing",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 7,
+                        "lineNumber": 37,
+                        "name": "unpair",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 8,
+                        "lineNumber": 55,
+                        "name": "pairingTimeout",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "pairinghandler.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Server",
+                "lineNumber": 16,
+                "object": true,
+                "qualifiedClassName": "Server",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 27,
+                        "name": "closed",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QTcpServer"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "server.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "UploadJob",
+                "lineNumber": 19,
+                "object": true,
+                "qualifiedClassName": "UploadJob",
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 0,
+                        "lineNumber": 41,
+                        "name": "uploadNextPacket",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "bytes",
+                                "type": "qint64"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 42,
+                        "name": "encryptedBytesWritten",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 2,
+                        "lineNumber": 43,
+                        "name": "aboutToClose",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 3,
+                        "lineNumber": 44,
+                        "name": "finishWithoutTransfer",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 4,
+                        "lineNumber": 45,
+                        "name": "inputOpenFailed",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "KJob"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "uploadjob.h",
+        "outputRevision": 69
+    }
+]

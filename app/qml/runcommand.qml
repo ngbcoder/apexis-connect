@@ -30,26 +30,73 @@ Kirigami.ScrollablePage
 
     ListView {
         id: commandsList
+        spacing: 8
+        topMargin: 12
+        bottomMargin: 24
         model: RemoteCommandsModel {
             deviceId: pluginInterface.deviceId
         }
-        delegate: ItemDelegate {
-            id: delegate
+        delegate: Item {
             width: ListView.view.width
-            text: name
+            height: delegate.implicitHeight
 
-            contentItem: Kirigami.TitleSubtitle {
-                title: delegate.text
-                subtitle: command
+            ItemDelegate {
+                id: delegate
+                anchors.left: parent.left
+                anchors.right: parent.right
+                anchors.leftMargin: 16
+                anchors.rightMargin: 16
+                padding: 12
+                text: name
+
+                background: Rectangle {
+                    radius: 16
+                    color: delegate.hovered
+                        ? Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.06)
+                        : Kirigami.Theme.alternateBackgroundColor
+                    border.width: 1
+                    border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
+                }
+
+                contentItem: RowLayout {
+                    spacing: 12
+
+                    IconBadge {
+                        iconName: "utilities-terminal"
+                        badgeSize: 40
+                    }
+
+                    ColumnLayout {
+                        Layout.fillWidth: true
+                        spacing: 2
+
+                        Label {
+                            text: delegate.text
+                            elide: Text.ElideRight
+                            font.weight: Font.Medium
+                            Layout.fillWidth: true
+                        }
+
+                        Label {
+                            text: command
+                            elide: Text.ElideRight
+                            font.pixelSize: 12
+                            color: Kirigami.Theme.disabledTextColor
+                            Layout.fillWidth: true
+                        }
+                    }
+                }
+
+                onClicked: pluginInterface.triggerCommand(key)
             }
-
-            onClicked: pluginInterface.triggerCommand(key)
         }
 
-        Kirigami.PlaceholderMessage {
+        EmptyStateCard {
             visible: commandsList.count === 0
-            text: i18nd("kdeconnect-app", "No commands defined")
+            iconName: "utilities-terminal"
+            title: i18nd("kdeconnect-app", "No commands defined")
             anchors.centerIn: parent
+            width: Math.min(parent.width - 32, 340)
         }
     }
 }

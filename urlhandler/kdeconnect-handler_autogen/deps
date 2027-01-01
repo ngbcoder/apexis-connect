@@ -1,0 +1,5 @@
+kdeconnect-handler_autogen/timestamp: \
+	/home/hoid/lp/apexis-connect/icons/custom_icons.qrc \
+	/home/hoid/lp/apexis-connect/urlhandler/CMakeLists.txt \
+	/home/hoid/lp/apexis-connect/urlhandler/kdeconnect-handler.cpp \
+	/usr/bin/cmake

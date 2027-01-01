@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "BluetoothDeviceLink",
+            "lineNumber": 21,
+            "object": true,
+            "qualifiedClassName": "BluetoothDeviceLink",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 41,
+                    "name": "dataReceived",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "DeviceLink"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bluetoothdevicelink.h",
+    "outputRevision": 69
+}

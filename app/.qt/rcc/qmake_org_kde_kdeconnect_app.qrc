@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/org/kde/kdeconnect/app">
+    <file alias="qmldir">/home/hoid/lp/apexis-connect/bin/org/kde/kdeconnect/app/qmldir</file>
+  </qresource>
+</RCC>
+

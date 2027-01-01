@@ -1,0 +1,6 @@
+--interactive
+--resource
+/home/hoid/lp/apexis-connect/app/.qt/rcc/qmake_org_kde_kdeconnect_app.qrc
+--resource
+/home/hoid/lp/apexis-connect/app/.qt/rcc/kdeconnect-app_raw_qml_0.qrc
+/home/hoid/lp/apexis-connect/bin/kdeconnect-app

@@ -1,0 +1,11 @@
+kdeconnectd_autogen/timestamp: \
+	/home/hoid/lp/apexis-connect/daemon/CMakeLists.txt \
+	/home/hoid/lp/apexis-connect/daemon/kdeconnectd.cpp \
+	/home/hoid/lp/apexis-connect/daemon/kdeconnectd_debug.cpp \
+	/home/hoid/lp/apexis-connect/daemon/kdeconnectd_debug.h \
+	/home/hoid/lp/apexis-connect/daemon/org.kde.kdeconnect.daemon.desktop.cmake \
+	/home/hoid/lp/apexis-connect/daemon/org.kde.kdeconnect.service.in \
+	/home/hoid/lp/apexis-connect/icons/custom_icons.qrc \
+	/usr/share/ECM/modules/ECMQtDeclareLoggingCategory.cpp.in \
+	/usr/share/ECM/modules/ECMQtDeclareLoggingCategory.h.in \
+	/usr/bin/cmake

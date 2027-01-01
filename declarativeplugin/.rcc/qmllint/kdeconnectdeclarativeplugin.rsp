@@ -1,0 +1,16 @@
+--bare
+-I
+/home/hoid/lp/apexis-connect/bin
+-I
+/home/hoid/lp/apexis-connect/bin/org/kde/kdeconnect
+-I
+/home/hoid/lp/apexis-connect/bin
+-I
+/usr/lib/qt6/qml
+--resource
+/home/hoid/lp/apexis-connect/declarativeplugin/.qt/rcc/qmake_org_kde_kdeconnect.qrc
+--resource
+/home/hoid/lp/apexis-connect/declarativeplugin/.qt/rcc/kdeconnectdeclarativeplugin_raw_qml_0.qrc
+/home/hoid/lp/apexis-connect/declarativeplugin/qml/DBusProperty.qml
+/home/hoid/lp/apexis-connect/declarativeplugin/qml/PluginChecker.qml
+/home/hoid/lp/apexis-connect/declarativeplugin/qml/RemoteKeyboard.qml

@@ -29,6 +29,9 @@
 #include "generated/smsinterface.h"
 #include "generated/virtualmonitorinterface.h"
 
+#include <QDBusInterface>
+#include <QVariantList>
+
 /**
  * Using these "proxy" classes just in case we need to rename the
  * interface, so we can change the class name in a single place.
@@ -263,6 +266,19 @@ public:
     explicit ClipboardDbusInterface(const QString &deviceId, QObject *parent = nullptr);
 Q_SIGNALS:
     void autoShareDisabledChangedProxy(bool b);
+};
+
+class KDECONNECTDBUSINTERFACES_EXPORT HandoverDbusInterface : public QObject
+{
+    Q_OBJECT
+public:
+    explicit HandoverDbusInterface(const QString &deviceId, QObject *parent = nullptr);
+
+    Q_INVOKABLE QVariantList getBluetoothDevices();
+    Q_INVOKABLE bool requestHandover(const QString &address, const QString &kind);
+
+private:
+    QDBusInterface m_iface;
 };
 
 #endif

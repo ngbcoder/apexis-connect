@@ -1,0 +1,130 @@
+{
+    "classes": [
+        {
+            "className": "DBusResponseWaiter",
+            "lineNumber": 17,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "variant",
+                            "type": "QVariant"
+                        }
+                    ],
+                    "index": 0,
+                    "isConst": true,
+                    "lineNumber": 25,
+                    "name": "waitForReply",
+                    "returnType": "QVariant"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "DBusResponseWaiter",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "DBusAsyncResponse",
+            "lineNumber": 36,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "e",
+                            "type": "QVariant"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 44,
+                    "name": "setPendingCall",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 39,
+                    "name": "autoDelete",
+                    "override": false,
+                    "read": "autodelete",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setAutodelete"
+                }
+            ],
+            "qualifiedClassName": "DBusAsyncResponse",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "result",
+                            "type": "QVariant"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 56,
+                    "name": "success",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 57,
+                    "name": "error",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "watcher",
+                            "type": "QDBusPendingCallWatcher*"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 60,
+                    "name": "onCallFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 61,
+                    "name": "onTimeout",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "responsewaiter.h",
+    "outputRevision": 69
+}

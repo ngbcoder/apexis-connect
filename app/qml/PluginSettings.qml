@@ -64,6 +64,9 @@ Kirigami.ScrollablePage {
 
     ListView {
         id: pluginList
+        spacing: 8
+        topMargin: 12
+        bottomMargin: 24
         Accessible.role: Accessible.List
         model: KItemModels.KSortFilterProxyModel {
             filterString: root.filterString
@@ -76,77 +79,101 @@ Kirigami.ScrollablePage {
             }
         }
 
-        delegate: ItemDelegate {
-            id: pluginDelegate
-
+        delegate: Item {
             width: ListView.view.width
+            height: pluginDelegate.implicitHeight
 
-            required property var model
+            ItemDelegate {
+                id: pluginDelegate
 
-            checkable: true
-            checked: model.isChecked
+                anchors.left: parent.left
+                anchors.right: parent.right
+                anchors.leftMargin: 16
+                anchors.rightMargin: 16
+                padding: 12
 
-            KeyNavigation.tab: settingsButton
-            KeyNavigation.right: settingsButton
+                required property var model
 
-            Accessible.description: model.description
-            Accessible.role: Accessible.CheckBox
+                checkable: true
+                checked: model.isChecked
 
-            onToggled: {
-                pluginList.currentIndex = model.index
-                model.isChecked = !model.isChecked
-            }
+                KeyNavigation.tab: settingsButton
+                KeyNavigation.right: settingsButton
 
-            contentItem: RowLayout {
-                CheckBox {
-                    id: serviceCheck
-                    Layout.alignment: Qt.AlignVCenter
-                    checked: pluginDelegate.model.isChecked
+                Accessible.description: model.description
+                Accessible.role: Accessible.CheckBox
 
-                    activeFocusOnTab: false
-                    onToggled: {
-                        pluginDelegate.model.isChecked = checked
+                onToggled: {
+                    pluginList.currentIndex = model.index
+                    model.isChecked = !model.isChecked
+                }
+
+                background: Rectangle {
+                    radius: 16
+                    color: pluginDelegate.hovered
+                        ? Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.06)
+                        : Kirigami.Theme.alternateBackgroundColor
+                    border.width: 1
+                    border.color: pluginDelegate.checked
+                        ? Qt.rgba(21/255, 101/255, 192/255, 0.35)
+                        : Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
+                }
+
+                contentItem: RowLayout {
+                    spacing: 12
+
+                    CheckBox {
+                        id: serviceCheck
+                        Layout.alignment: Qt.AlignVCenter
+                        checked: pluginDelegate.model.isChecked
+
+                        activeFocusOnTab: false
+                        onToggled: {
+                            pluginDelegate.model.isChecked = checked
+                        }
+
+                        Accessible.ignored: true
                     }
 
-                    Accessible.ignored: true
-                }
+                    IconBadge {
+                        iconName: pluginDelegate.model.iconName
+                        badgeSize: 40
+                    }
 
-                Kirigami.Icon {
-                    source: pluginDelegate.model.iconName
-                }
-
-                ColumnLayout {
-                    spacing: 0
-                    Layout.fillWidth: true
-                    Layout.alignment: Qt.AlignVCenter
-
-                    Label {
+                    ColumnLayout {
+                        spacing: 2
                         Layout.fillWidth: true
-                        text: pluginDelegate.model.name
-                        elide: Text.ElideRight
+                        Layout.alignment: Qt.AlignVCenter
+
+                        Label {
+                            Layout.fillWidth: true
+                            text: pluginDelegate.model.name
+                            elide: Text.ElideRight
+                            font.weight: Font.Medium
+                        }
+
+                        Label {
+                            Layout.fillWidth: true
+                            text: pluginDelegate.model.description
+                            elide: Text.ElideRight
+                            font.pixelSize: 12
+                            color: Kirigami.Theme.disabledTextColor
+                        }
                     }
 
-                    Label {
-                        Layout.fillWidth: true
-                        text: pluginDelegate.model.description
-                        elide: Text.ElideRight
-                        font: Kirigami.Theme.smallFont
-                        opacity: 0.7
-                    }
-                }
+                    ToolButton {
+                        id: settingsButton
 
-                ToolButton {
-                    id: settingsButton
+                        visible: pluginDelegate.model.configSource != ""
 
-                    visible: pluginDelegate.model.configSource != ""
+                        icon.name: "settings-configure"
 
-                    icon.name: "settings-configure"
-
-                    onClicked: {
-                        pageStack.push(pluginDelegate.model.configSource, {
-                            title: pluginDelegate.model.name,
-                            device: root.device,
-                        });
+                        onClicked: {
+                            pageStack.push(pluginDelegate.model.configSource, {
+                                title: pluginDelegate.model.name,
+                                device: root.device,
+                            });
+                        }
                     }
                 }
             }

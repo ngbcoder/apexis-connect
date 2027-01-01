@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "MultiplexChannel",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "MultiplexChannel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QIODevice"
+                }
+            ]
+        }
+    ],
+    "inputFile": "multiplexchannel.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,12 @@
+<RCC>
+  <qresource prefix="/qt/qml/org/kde/kdeconnect/sms/">
+    <file alias="Main.qml">/home/hoid/lp/apexis-connect/smsapp/qml/Main.qml</file>
+    <file alias="ConversationList.qml">/home/hoid/lp/apexis-connect/smsapp/qml/ConversationList.qml</file>
+    <file alias="ConversationDisplay.qml">/home/hoid/lp/apexis-connect/smsapp/qml/ConversationDisplay.qml</file>
+    <file alias="ChatMessage.qml">/home/hoid/lp/apexis-connect/smsapp/qml/ChatMessage.qml</file>
+    <file alias="MessageAttachments.qml">/home/hoid/lp/apexis-connect/smsapp/qml/MessageAttachments.qml</file>
+    <file alias="AttachmentViewer.qml">/home/hoid/lp/apexis-connect/smsapp/qml/AttachmentViewer.qml</file>
+    <file alias="SendingArea.qml">/home/hoid/lp/apexis-connect/smsapp/qml/SendingArea.qml</file>
+  </qresource>
+</RCC>
+

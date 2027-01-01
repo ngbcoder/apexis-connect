@@ -1,0 +1,11 @@
+--resource
+/home/hoid/lp/apexis-connect/smsapp/.qt/rcc/qmake_org_kde_kdeconnect_sms.qrc
+--resource
+/home/hoid/lp/apexis-connect/smsapp/.qt/rcc/kdeconnect-sms_raw_qml_0.qrc
+/qt/qml/org/kde/kdeconnect/sms/Main.qml
+/qt/qml/org/kde/kdeconnect/sms/ConversationList.qml
+/qt/qml/org/kde/kdeconnect/sms/ConversationDisplay.qml
+/qt/qml/org/kde/kdeconnect/sms/ChatMessage.qml
+/qt/qml/org/kde/kdeconnect/sms/MessageAttachments.qml
+/qt/qml/org/kde/kdeconnect/sms/AttachmentViewer.qml
+/qt/qml/org/kde/kdeconnect/sms/SendingArea.qml

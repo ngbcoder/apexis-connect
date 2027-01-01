@@ -1,0 +1,1 @@
+/home/hoid/lp/apexis-connect/dbusinterfaces/kdeconnectdbusinterfaces_autogen/include/moc_dbusinterfaces.cpp.json

@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/org/kde/kdeconnect/">
+    <file alias="DBusProperty.qml">/home/hoid/lp/apexis-connect/declarativeplugin/qml/DBusProperty.qml</file>
+    <file alias="PluginChecker.qml">/home/hoid/lp/apexis-connect/declarativeplugin/qml/PluginChecker.qml</file>
+    <file alias="RemoteKeyboard.qml">/home/hoid/lp/apexis-connect/declarativeplugin/qml/RemoteKeyboard.qml</file>
+  </qresource>
+</RCC>
+

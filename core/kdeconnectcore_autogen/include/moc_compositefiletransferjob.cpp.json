@@ -1,0 +1,61 @@
+{
+    "classes": [
+        {
+            "className": "CompositeFileTransferJob",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "CompositeFileTransferJob",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "job",
+                            "type": "KJob*"
+                        },
+                        {
+                            "name": "unit",
+                            "type": "KJob::Unit"
+                        },
+                        {
+                            "name": "amount",
+                            "type": "qulonglong"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 32,
+                    "name": "slotProcessedAmount",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "job",
+                            "type": "KJob*"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 33,
+                    "name": "slotResult",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 34,
+                    "name": "startNextSubJob",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KCompositeJob"
+                }
+            ]
+        }
+    ],
+    "inputFile": "compositefiletransferjob.h",
+    "outputRevision": 69
+}

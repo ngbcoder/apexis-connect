@@ -1,0 +1,163 @@
+{
+    "classes": [
+        {
+            "className": "AbstractPointerLocker",
+            "lineNumber": 13,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 16,
+                    "name": "isSupported",
+                    "notify": "supportedChanged",
+                    "override": false,
+                    "read": "isSupported",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 17,
+                    "name": "isLocked",
+                    "notify": "lockedChanged",
+                    "override": false,
+                    "read": "isLocked",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setLocked"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 18,
+                    "name": "isLockEffective",
+                    "notify": "lockEffectiveChanged",
+                    "override": false,
+                    "read": "isLockEffective",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 19,
+                    "name": "window",
+                    "notify": "windowChanged",
+                    "override": false,
+                    "read": "window",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QWindow*",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setWindow"
+                }
+            ],
+            "qualifiedClassName": "AbstractPointerLocker",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "isSupported",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 38,
+                    "name": "supportedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "isLocked",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 39,
+                    "name": "lockedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "isLockEffective",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 40,
+                    "name": "lockEffectiveChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 41,
+                    "name": "windowChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "delta",
+                            "type": "QPointF"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 42,
+                    "name": "pointerMoved",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "PointerLockerQt",
+            "lineNumber": 48,
+            "object": true,
+            "qualifiedClassName": "PointerLockerQt",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractPointerLocker"
+                }
+            ]
+        }
+    ],
+    "inputFile": "pointerlocker.h",
+    "outputRevision": 69
+}

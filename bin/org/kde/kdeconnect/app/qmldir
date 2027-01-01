@@ -1,0 +1,21 @@
+module org.kde.kdeconnect.app
+export 254.254
+typeinfo kdeconnect-app.qmltypes
+prefer :/qt/qml/org/kde/kdeconnect/app/
+Main 254.0 Main.qml
+PluginItem 254.0 PluginItem.qml
+BatteryInfo 254.0 BatteryInfo.qml
+ConnectivityInfo 254.0 ConnectivityInfo.qml
+DevicePage 254.0 DevicePage.qml
+MprisSlider 254.0 MprisSlider.qml
+PluginSettings 254.0 PluginSettings.qml
+Settings 254.0 Settings.qml
+WelcomePage 254.0 WelcomePage.qml
+NotificationPanel 254.0 NotificationPanel.qml
+HeroHeader 254.0 HeroHeader.qml
+IconBadge 254.0 IconBadge.qml
+SectionLabel 254.0 SectionLabel.qml
+StatusBannerCard 254.0 StatusBannerCard.qml
+EmptyStateCard 254.0 EmptyStateCard.qml
+depends QtQuick
+

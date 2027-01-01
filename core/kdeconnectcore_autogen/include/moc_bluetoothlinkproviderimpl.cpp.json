@@ -1,0 +1,170 @@
+{
+    "classes": [
+        {
+            "className": "BluetoothLinkProviderImpl",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "BluetoothLinkProviderImpl",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 54,
+                    "name": "connectionReceived",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 36,
+                    "name": "onNetworkChange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 37,
+                    "name": "onStart",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 38,
+                    "name": "onStop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "oldPtr",
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 39,
+                    "name": "onLinkDestroyed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 40,
+                    "name": "onStartDiscovery",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 41,
+                    "name": "connectError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "peerAddress",
+                            "type": "QBluetoothAddress"
+                        },
+                        {
+                            "name": "socket",
+                            "type": "MultiplexChannel*"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 44,
+                    "name": "socketDisconnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 46,
+                    "name": "serverNewConnection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "peerAddress",
+                            "type": "QBluetoothAddress"
+                        },
+                        {
+                            "name": "socket",
+                            "type": "QSharedPointer<MultiplexChannel>"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 47,
+                    "name": "serverDataReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "socket",
+                            "type": "QPointer<QBluetoothSocket>"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 48,
+                    "name": "clientConnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "peerAddress",
+                            "type": "QBluetoothAddress"
+                        },
+                        {
+                            "name": "socket",
+                            "type": "QSharedPointer<MultiplexChannel>"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 49,
+                    "name": "clientIdentityReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "info",
+                            "type": "QBluetoothServiceInfo"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 51,
+                    "name": "serviceDiscovered",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bluetoothlinkproviderimpl.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "BluetoothLinkProvider",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "BluetoothLinkProvider",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "link",
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 59,
+                    "name": "onNewDeviceLink",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "LinkProvider"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bluetoothlinkprovider.h",
+    "outputRevision": 69
+}

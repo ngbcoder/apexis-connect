@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "KdeConnectPlugin",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "KdeConnectPlugin",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "kdeconnectplugin.h",
+    "outputRevision": 69
+}

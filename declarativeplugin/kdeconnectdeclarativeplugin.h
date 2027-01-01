@@ -157,6 +157,14 @@ class ClipboardDbusInterfaceForeign
     QML_FOREIGN(ClipboardDbusInterface)
 };
 
+class HandoverDbusInterfaceForeign
+{
+    Q_GADGET
+    QML_NAMED_ELEMENT(HandoverDbusInterface)
+    QML_UNCREATABLE("")
+    QML_FOREIGN(HandoverDbusInterface)
+};
+
 class RemoteKeyboardDbusInterfaceForeign
 {
     Q_GADGET

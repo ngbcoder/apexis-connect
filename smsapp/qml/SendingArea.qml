@@ -163,17 +163,22 @@ ColumnLayout {
 
                         id: sendButton
                         enabled: (messageField.text.length || selectedFileUrls.length) && !isSendingInProcess
-                        Layout.preferredWidth: Kirigami.Units.gridUnit * 2
-                        Layout.preferredHeight: Kirigami.Units.gridUnit * 2
+                        Layout.preferredWidth: 40
+                        Layout.preferredHeight: 40
                         padding: 0
+                        background: Rectangle {
+                            radius: 14
+                            color: sendButton.enabled ? (sendButton.hovered ? "#1976D2" : "#1565C0") : Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.12)
+                        }
                         Kirigami.Icon {
                             source: "document-send"
                             enabled: sendButton.enabled
                             isMask: true
+                            color: sendButton.enabled ? "white" : Kirigami.Theme.disabledTextColor
                             smooth: true
                             anchors.centerIn: parent
-                            width: Kirigami.Units.gridUnit * 1.5
-                            height: width
+                            width: 20
+                            height: 20
                         }
 
                         property bool messageSent: false

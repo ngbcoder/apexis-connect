@@ -1,0 +1,9 @@
+kdeconnect-app_autogen/timestamp: \
+	/home/hoid/lp/apexis-connect/app/CMakeLists.txt \
+	/home/hoid/lp/apexis-connect/app/main.cpp \
+	/home/hoid/lp/apexis-connect/icons/custom_icons.qrc \
+	/usr/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in \
+	/usr/lib/cmake/Qt6Qml/Qt6QmlModuleDirMappingTemplate.qrc.in \
+	/usr/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in \
+	/usr/share/ECM/modules/ECMVersionHeader.h.in \
+	/usr/bin/cmake

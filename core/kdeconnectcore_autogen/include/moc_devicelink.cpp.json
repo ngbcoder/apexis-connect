@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "DeviceLink",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "DeviceLink",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "np",
+                            "type": "NetworkPacket"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 55,
+                    "name": "receivedPacket",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "devicelink.h",
+    "outputRevision": 69
+}

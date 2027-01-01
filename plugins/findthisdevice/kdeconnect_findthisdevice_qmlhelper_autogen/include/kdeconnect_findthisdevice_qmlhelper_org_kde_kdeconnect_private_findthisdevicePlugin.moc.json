@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "org_kde_kdeconnect_private_findthisdevicePlugin",
+            "lineNumber": 11,
+            "object": true,
+            "qualifiedClassName": "org_kde_kdeconnect_private_findthisdevicePlugin",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QQmlEngineExtensionPlugin"
+                }
+            ]
+        }
+    ],
+    "inputFile": "kdeconnect_findthisdevice_qmlhelper_org_kde_kdeconnect_private_findthisdevicePlugin.cpp",
+    "outputRevision": 69
+}

@@ -1,0 +1,645 @@
+[
+    {
+        "classes": [
+            {
+                "className": "AttachmentsHelper",
+                "lineNumber": 13,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "mimetypeString",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "source",
+                                "type": "QUrl"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 23,
+                        "name": "saveAttachment",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "AttachmentsHelper",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "attachmentshelper.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "AppData",
+                "lineNumber": 36,
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 39,
+                        "member": "m_initialMessage",
+                        "name": "initialMessage",
+                        "notify": "initialMessageChanged",
+                        "override": false,
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 40,
+                        "name": "deviceId",
+                        "notify": "deviceIdChanged",
+                        "override": false,
+                        "read": "deviceId",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setDeviceId"
+                    }
+                ],
+                "qualifiedClassName": "AppData",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 72,
+                        "name": "initialMessageChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 73,
+                        "name": "deviceIdChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "main.cpp",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "AttachmentInfo",
+                "gadget": true,
+                "lineNumber": 16,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 19,
+                        "name": "partID",
+                        "override": false,
+                        "read": "partID",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "qint64",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 20,
+                        "name": "mimeType",
+                        "override": false,
+                        "read": "mimeType",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 2,
+                        "lineNumber": 21,
+                        "name": "uniqueIdentifier",
+                        "override": false,
+                        "read": "uniqueIdentifier",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    }
+                ],
+                "qualifiedClassName": "AttachmentInfo"
+            }
+        ],
+        "inputFile": "attachmentinfo.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "ConversationListModel",
+                "enums": [
+                    {
+                        "isClass": false,
+                        "isFlag": false,
+                        "lineNumber": 26,
+                        "name": "Roles",
+                        "values": [
+                            "FromMeRole",
+                            "SenderRole",
+                            "DateRole",
+                            "AddressesRole",
+                            "ConversationIdRole",
+                            "MultitargetRole",
+                            "AttachmentPreview"
+                        ]
+                    }
+                ],
+                "lineNumber": 17,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "lineNumber": 45,
+                        "name": "refresh",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "address",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 7,
+                        "lineNumber": 50,
+                        "name": "createConversationForAddress",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 20,
+                        "name": "deviceId",
+                        "notify": "deviceIdChanged",
+                        "override": false,
+                        "read": "deviceId",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setDeviceId"
+                    }
+                ],
+                "qualifiedClassName": "ConversationListModel",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 60,
+                        "name": "deviceIdChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "msg",
+                                "type": "QDBusVariant"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 53,
+                        "name": "handleCreatedConversation",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "msg",
+                                "type": "QDBusVariant"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 54,
+                        "name": "handleConversationUpdated",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "ConversationMessage"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 55,
+                        "name": "createRowFromMessage",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "error",
+                                "type": "QDBusError"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 56,
+                        "name": "printDBusError",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "lineNumber": 57,
+                        "name": "displayContacts",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QStandardItemModel"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "conversationlistmodel.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "ConversationModel",
+                "enums": [
+                    {
+                        "isClass": false,
+                        "isFlag": false,
+                        "lineNumber": 33,
+                        "name": "Roles",
+                        "values": [
+                            "FromMeRole",
+                            "SenderRole",
+                            "DateRole",
+                            "AvatarRole",
+                            "AttachmentsRole"
+                        ]
+                    },
+                    {
+                        "isClass": true,
+                        "isFlag": false,
+                        "lineNumber": 65,
+                        "name": "RequestMessageRole",
+                        "values": [
+                            "FetchMore",
+                            "UiPrefetch",
+                            "UiTimer"
+                        ]
+                    }
+                ],
+                "lineNumber": 22,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "textMessage",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "attachmentUrls",
+                                "type": "QList<QUrl>"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 58,
+                        "name": "sendReplyToConversation",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "textMessage",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "addressList",
+                                "type": "QList<ConversationAddress>"
+                            },
+                            {
+                                "name": "attachmentUrls",
+                                "type": "QList<QUrl>"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 59,
+                        "name": "startNewConversation",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 7,
+                        "isConst": true,
+                        "lineNumber": 61,
+                        "name": "getCharCountInfo",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "partID",
+                                "type": "qint64"
+                            },
+                            {
+                                "name": "UniqueIdentifier",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 8,
+                        "lineNumber": 63,
+                        "name": "requestAttachmentPath",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "role",
+                                "type": "ConversationModel::RequestMessageRole"
+                            }
+                        ],
+                        "index": 9,
+                        "lineNumber": 72,
+                        "name": "requestMessages",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 25,
+                        "name": "threadId",
+                        "override": false,
+                        "read": "threadId",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "qint64",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setThreadId"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 26,
+                        "name": "deviceId",
+                        "notify": "deviceIdChanged",
+                        "override": false,
+                        "read": "deviceId",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setDeviceId"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 2,
+                        "lineNumber": 27,
+                        "name": "addressList",
+                        "override": false,
+                        "read": "addressList",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QList<ConversationAddress>",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setAddressList"
+                    }
+                ],
+                "qualifiedClassName": "ConversationModel",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 78,
+                        "name": "gotNewMessage",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "filePath",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "fileName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 79,
+                        "name": "filePathReceived",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "value",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 80,
+                        "name": "deviceIdChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "QDBusVariant"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 83,
+                        "name": "handleConversationUpdate",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "QDBusVariant"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 84,
+                        "name": "handleConversationCreated",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QStandardItemModel"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "conversationmodel.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "ConversationsSortFilterProxyModel",
+                "interfaces": [
+                    [
+                        {
+                            "className": "QQmlParserStatus",
+                            "id": "\"org.qt-project.Qt.QQmlParserStatus\""
+                        }
+                    ]
+                ],
+                "lineNumber": 17,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "role",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 43,
+                        "name": "setConversationsFilterRole",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "address",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 49,
+                        "name": "doesAddressExists",
+                        "returnType": "bool"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 21,
+                        "name": "sortOrder",
+                        "override": false,
+                        "read": "sortOrder",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "Qt::SortOrder",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setSortOrder"
+                    }
+                ],
+                "qualifiedClassName": "ConversationsSortFilterProxyModel",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QSortFilterProxyModel"
+                    },
+                    {
+                        "access": "public",
+                        "name": "QQmlParserStatus"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "conversationssortfilterproxymodel.h",
+        "outputRevision": 69
+    }
+]

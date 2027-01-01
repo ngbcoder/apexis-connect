@@ -172,6 +172,9 @@ Kirigami.ScrollablePage
 
     ListView {
         id: view
+        spacing: 8
+        topMargin: 12
+        bottomMargin: 24
         model: QSortFilterProxyModel {
             sortOrder: Qt.DescendingOrder
             filterCaseSensitivity: Qt.CaseInsensitive
@@ -206,65 +209,97 @@ Kirigami.ScrollablePage
 
         Keys.forwardTo: [headerItem]
 
-        delegate: ItemDelegate {
-            id: listItem
-            text: displayNames
+        delegate: Item {
             width: view.width
+            height: listItem.implicitHeight
 
-            required property string displayNames
-            required property string toolTip
-            required property var decoration
-            required property var attachmentPreview
-            required property int index
-            required property var addresses
-            required property bool isMultitarget
-            required property int conversationId
+            ItemDelegate {
+                id: listItem
+                anchors.left: parent.left
+                anchors.right: parent.right
+                anchors.leftMargin: 16
+                anchors.rightMargin: 16
+                padding: 12
+                text: displayNames
 
-            // Keep the currently-open chat highlighted even if this element is not focused
-            highlighted: ListView.isCurrentItem
+                required property string displayNames
+                required property string toolTip
+                required property var decoration
+                required property var attachmentPreview
+                required property int index
+                required property var addresses
+                required property bool isMultitarget
+                required property int conversationId
 
-            function startChat() {
-                view.currentItem.forceActiveFocus();
-                applicationWindow().pageStack.pop(page);
-                applicationWindow().pageStack.push(chatView, {
-                                                       addresses: listItem.addresses,
-                                                       conversationId: listItem.conversationId,
-                                                       isMultitarget: listItem.isMultitarget,
-                                                       initialMessage: page.initialMessage})
-                initialMessage = ""
-            }
+                // Keep the currently-open chat highlighted even if this element is not focused
+                highlighted: ListView.isCurrentItem
 
-            onClicked: {
-                view.currentIndex = index
-                startChat();
-            }
-
-            // Note: Width calcs to account for scrollbar coming and going
-            contentItem: RowLayout {
-                id: contentRow
-                spacing: Kirigami.Units.smallSpacing
-                implicitWidth: view.width - Kirigami.Units.largeSpacing
-
-                Kirigami.Icon {
-                    id: contactIcon
-                    source: listItem.decoration
+                function startChat() {
+                    view.currentItem.forceActiveFocus();
+                    applicationWindow().pageStack.pop(page);
+                    applicationWindow().pageStack.push(chatView, {
+                                                           addresses: listItem.addresses,
+                                                           conversationId: listItem.conversationId,
+                                                           isMultitarget: listItem.isMultitarget,
+                                                           initialMessage: page.initialMessage})
+                    initialMessage = ""
                 }
 
-                // Set width here to force elide and account for scrollbar
-                KirigamiDelegates.TitleSubtitle {
-                    title: listItem.text
-                    subtitle: listItem.toolTip
-                    elide: Text.ElideRight
-                    Layout.fillWidth: true
+                onClicked: {
+                    view.currentIndex = index
+                    startChat();
                 }
 
-                Kirigami.ShadowedImage {
-                    id: thumbnailItem
-                    source: listItem.attachmentPreview === undefined ? "" : `image://thumbnailsProvider/${listItem.attachmentPreview}`
-                    visible: listItem.attachmentPreview !== undefined
-                    width: KirigamiPlatform.Units.iconSizes.medium
-                    height: KirigamiPlatform.Units.iconSizes.medium
-                    radius: thumbnailItem.width / 6
+                background: Rectangle {
+                    radius: 16
+                    color: listItem.highlighted
+                        ? Qt.rgba(21/255, 101/255, 192/255, 0.16)
+                        : listItem.hovered
+                            ? Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.06)
+                            : Kirigami.Theme.alternateBackgroundColor
+                    border.width: listItem.highlighted ? 1.5 : 1
+                    border.color: listItem.highlighted
+                        ? "#1565C0"
+                        : Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
+                }
+
+                // Note: Width calcs to account for scrollbar coming and going
+                contentItem: RowLayout {
+                    id: contentRow
+                    spacing: 12
+                    implicitWidth: listItem.width - 24
+
+                    Rectangle {
+                        width: 44
+                        height: 44
+                        radius: 22
+                        color: Qt.rgba(21/255, 101/255, 192/255, 0.14)
+
+                        Kirigami.Icon {
+                            id: contactIcon
+                            anchors.centerIn: parent
+                            source: listItem.decoration
+                            implicitWidth: 24
+                            implicitHeight: 24
+                        }
+                    }
+
+                    // Set width here to force elide and account for scrollbar
+                    KirigamiDelegates.TitleSubtitle {
+                        title: listItem.text
+                        subtitle: listItem.toolTip
+                        elide: Text.ElideRight
+                        Layout.fillWidth: true
+                    }
+
+                    Kirigami.ShadowedImage {
+                        id: thumbnailItem
+                        source: listItem.attachmentPreview === undefined ? "" : `image://thumbnailsProvider/${listItem.attachmentPreview}`
+                        visible: listItem.attachmentPreview !== undefined
+                        width: KirigamiPlatform.Units.iconSizes.medium
+                        height: KirigamiPlatform.Units.iconSizes.medium
+                        radius: 10
+                    }
                 }
             }
         }

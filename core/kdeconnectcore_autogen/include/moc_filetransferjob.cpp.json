@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "FileTransferJob",
+            "lineNumber": 28,
+            "object": true,
+            "qualifiedClassName": "FileTransferJob",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 58,
+                    "name": "doStart",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KJob"
+                }
+            ]
+        }
+    ],
+    "inputFile": "filetransferjob.h",
+    "outputRevision": 69
+}

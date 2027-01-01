@@ -1,0 +1,1166 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "KdeConnectPluginConfig"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "KdeConnectPluginConfig"
+                }
+            ],
+            "className": "KdeConnectPluginConfigForeign",
+            "gadget": true,
+            "lineNumber": 34,
+            "qualifiedClassName": "KdeConnectPluginConfigForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "DBusAsyncResponse"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "DBusAsyncResponse"
+                }
+            ],
+            "className": "DBusAsyncResponseForeign",
+            "gadget": true,
+            "lineNumber": 41,
+            "qualifiedClassName": "DBusAsyncResponseForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "CommandsModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "CommandsModel"
+                }
+            ],
+            "className": "CommandsModelForeign",
+            "gadget": true,
+            "lineNumber": 48,
+            "qualifiedClassName": "CommandsModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "PluginModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "PluginModel"
+                }
+            ],
+            "className": "PluginModelForeign",
+            "gadget": true,
+            "lineNumber": 55,
+            "qualifiedClassName": "PluginModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "DevicesModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "DevicesModel"
+                }
+            ],
+            "className": "DevicesModelForeign",
+            "gadget": true,
+            "lineNumber": 62,
+            "qualifiedClassName": "DevicesModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "DevicesSortProxyModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "DevicesSortProxyModel"
+                }
+            ],
+            "className": "DevicesSortProxyModelForeign",
+            "gadget": true,
+            "lineNumber": 69,
+            "qualifiedClassName": "DevicesSortProxyModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "DevicesPluginFilterProxyModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "DevicesPluginFilterProxyModel"
+                }
+            ],
+            "className": "DevicesPluginFilterProxyModelForeign",
+            "gadget": true,
+            "lineNumber": 76,
+            "qualifiedClassName": "DevicesPluginFilterProxyModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "NotificationsModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "NotificationsModel"
+                }
+            ],
+            "className": "NotificationsModelForeign",
+            "gadget": true,
+            "lineNumber": 83,
+            "qualifiedClassName": "NotificationsModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "RemoteCommandsModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "RemoteCommandsModel"
+                }
+            ],
+            "className": "RemoteCommandsModelForeign",
+            "gadget": true,
+            "lineNumber": 90,
+            "qualifiedClassName": "RemoteCommandsModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "RemoteSinksModel"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "RemoteSinksModel"
+                }
+            ],
+            "className": "RemoteSinksModelForeign",
+            "gadget": true,
+            "lineNumber": 97,
+            "qualifiedClassName": "RemoteSinksModelForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "BatteryDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "BatteryDbusInterface"
+                }
+            ],
+            "className": "BatteryDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 104,
+            "qualifiedClassName": "BatteryDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "DeviceDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "DeviceDbusInterface"
+                }
+            ],
+            "className": "DeviceDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 112,
+            "qualifiedClassName": "DeviceDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "ConnectivityReportDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "ConnectivityReportDbusInterface"
+                }
+            ],
+            "className": "ConnectivityReportDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 120,
+            "qualifiedClassName": "ConnectivityReportDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "ShareDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "ShareDbusInterface"
+                }
+            ],
+            "className": "ShareDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 128,
+            "qualifiedClassName": "ShareDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "VirtualmonitorDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "VirtualmonitorDbusInterface"
+                }
+            ],
+            "className": "VirtualmonitorDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 136,
+            "qualifiedClassName": "VirtualmonitorDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "SftpDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "SftpDbusInterface"
+                }
+            ],
+            "className": "SftpDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 144,
+            "qualifiedClassName": "SftpDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "ClipboardDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "ClipboardDbusInterface"
+                }
+            ],
+            "className": "ClipboardDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 152,
+            "qualifiedClassName": "ClipboardDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "RemoteKeyboardDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "RemoteKeyboardDbusInterface"
+                }
+            ],
+            "className": "RemoteKeyboardDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 160,
+            "qualifiedClassName": "RemoteKeyboardDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "MprisDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "MprisDbusInterface"
+                }
+            ],
+            "className": "MprisDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 168,
+            "qualifiedClassName": "MprisDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "LockDeviceDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "LockDeviceDbusInterface"
+                }
+            ],
+            "className": "LockDeviceDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 176,
+            "qualifiedClassName": "LockDeviceDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "FindMyPhoneDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "FindMyPhoneDeviceDbusInterface"
+                }
+            ],
+            "className": "FindMyPhoneDeviceDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 184,
+            "qualifiedClassName": "FindMyPhoneDeviceDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "SmsDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "SmsDbusInterface"
+                }
+            ],
+            "className": "SmsDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 192,
+            "qualifiedClassName": "SmsDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "RemoteCommandsDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "RemoteCommandsDbusInterface"
+                }
+            ],
+            "className": "RemoteCommandsDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 200,
+            "qualifiedClassName": "RemoteCommandsDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "RemoteSystemVolumeDbusInterface"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": ""
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "RemoteSystemVolumeDbusInterface"
+                }
+            ],
+            "className": "RemoteSystemVolumeDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 208,
+            "qualifiedClassName": "RemoteSystemVolumeDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "DaemonDbusInterface"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "DaemonDbusInterface"
+                }
+            ],
+            "className": "DaemonDbusInterfaceForeign",
+            "gadget": true,
+            "lineNumber": 216,
+            "qualifiedClassName": "DaemonDbusInterfaceForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "OpenConfig"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "OpenConfig"
+                }
+            ],
+            "className": "OpenConfigForeign",
+            "gadget": true,
+            "lineNumber": 224,
+            "qualifiedClassName": "OpenConfigForeign"
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "DeviceNotificationsDbusInterfaceFactory",
+            "lineNumber": 232,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 238,
+                    "name": "create",
+                    "returnType": "DeviceNotificationsDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "DeviceNotificationsDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "DeviceDbusInterfaceFactory",
+            "lineNumber": 244,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 250,
+                    "name": "create",
+                    "returnType": "DeviceDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "DeviceDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "DeviceBatteryDbusInterfaceFactory",
+            "lineNumber": 256,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 262,
+                    "name": "create",
+                    "returnType": "BatteryDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "DeviceBatteryDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "DeviceConnectivityReportDbusInterfaceFactory",
+            "lineNumber": 268,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 274,
+                    "name": "create",
+                    "returnType": "ConnectivityReportDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "DeviceConnectivityReportDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "ShareDbusInterfaceFactory",
+            "lineNumber": 280,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 286,
+                    "name": "create",
+                    "returnType": "ShareDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "ShareDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "VirtualmonitorDbusInterfaceFactory",
+            "lineNumber": 292,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 298,
+                    "name": "create",
+                    "returnType": "VirtualmonitorDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "VirtualmonitorDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "SftpDbusInterfaceFactory",
+            "lineNumber": 304,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 310,
+                    "name": "create",
+                    "returnType": "SftpDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "SftpDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "SmsDbusInterfaceFactory",
+            "lineNumber": 316,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 322,
+                    "name": "create",
+                    "returnType": "SmsDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "SmsDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "ClipboardDbusInterfaceFactory",
+            "lineNumber": 328,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 334,
+                    "name": "create",
+                    "returnType": "ClipboardDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "ClipboardDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "RemoteSystemVolumeDbusInterfaceFactory",
+            "lineNumber": 340,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 346,
+                    "name": "create",
+                    "returnType": "RemoteSystemVolumeDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "RemoteSystemVolumeDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "RemoteKeyboardDbusInterfaceFactory",
+            "lineNumber": 352,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 358,
+                    "name": "create",
+                    "returnType": "RemoteKeyboardDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "RemoteKeyboardDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "RemoteControlDbusInterfaceFactory",
+            "lineNumber": 364,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 370,
+                    "name": "create",
+                    "returnType": "RemoteControlDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "RemoteControlDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "LockDeviceDbusInterfaceFactory",
+            "lineNumber": 376,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 382,
+                    "name": "create",
+                    "returnType": "LockDeviceDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "LockDeviceDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "FindMyPhoneDbusInterfaceFactory",
+            "lineNumber": 388,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 394,
+                    "name": "create",
+                    "returnType": "FindMyPhoneDeviceDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "FindMyPhoneDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "RemoteCommandsDbusInterfaceFactory",
+            "lineNumber": 400,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 406,
+                    "name": "create",
+                    "returnType": "RemoteCommandsDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "RemoteCommandsDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "MprisDbusInterfaceFactory",
+            "lineNumber": 412,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 418,
+                    "name": "create",
+                    "returnType": "MprisDbusInterface*"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "MprisDbusInterfaceFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "PointerLocker"
+                },
+                {
+                    "name": "QML.Foreign",
+                    "value": "AbstractPointerLocker"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "AbstractPointerLockerForeign",
+            "gadget": true,
+            "lineNumber": 424,
+            "qualifiedClassName": "AbstractPointerLockerForeign"
+        },
+        {
+            "className": "KdeConnectDeclarativePlugin",
+            "lineNumber": 448,
+            "object": true,
+            "qualifiedClassName": "KdeConnectDeclarativePlugin",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QQmlExtensionPlugin"
+                }
+            ]
+        }
+    ],
+    "inputFile": "kdeconnectdeclarativeplugin.h",
+    "outputRevision": 69
+}

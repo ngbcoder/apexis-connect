@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "AvahiDiscovery",
+            "lineNumber": 29,
+            "object": true,
+            "qualifiedClassName": "AvahiDiscovery",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "MdnsDiscovery"
+                }
+            ]
+        }
+    ],
+    "inputFile": "avahidiscovery.h",
+    "outputRevision": 69
+}

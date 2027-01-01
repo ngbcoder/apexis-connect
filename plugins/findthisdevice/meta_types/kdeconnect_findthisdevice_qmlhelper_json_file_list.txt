@@ -1,0 +1,2 @@
+/home/hoid/lp/apexis-connect/plugins/findthisdevice/kdeconnect_findthisdevice_qmlhelper_autogen/include/../EWIEGA46WW/moc_findthisdevicehelper.cpp.json
+/home/hoid/lp/apexis-connect/plugins/findthisdevice/kdeconnect_findthisdevice_qmlhelper_autogen/include/kdeconnect_findthisdevice_qmlhelper_org_kde_kdeconnect_private_findthisdevicePlugin.moc.json

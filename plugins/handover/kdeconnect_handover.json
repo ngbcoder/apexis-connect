@@ -1,0 +1,25 @@
+{
+    "$schema": "../kdeconnect.schema.json",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "KDE Connect"
+            }
+        ],
+        "Description": "Bluetooth device handover",
+        "EnabledByDefault": true,
+        "Icon": "bluetooth",
+        "License": "GPL",
+        "Name": "Handover"
+    },
+    "X-KdeConnect-OutgoingPacketType": [
+        "kdeconnect.handover.request",
+        "kdeconnect.handover.status",
+        "kdeconnect.handover.bluetooth.list"
+    ],
+    "X-KdeConnect-SupportedPacketType": [
+        "kdeconnect.handover.request",
+        "kdeconnect.handover.status",
+        "kdeconnect.handover.bluetooth.list"
+    ]
+}

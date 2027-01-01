@@ -1,0 +1,5 @@
+/home/hoid/lp/apexis-connect/declarativeplugin/kdeconnectdeclarativeplugin_autogen/include/moc_kdeconnectdeclarativeplugin.cpp.json
+/home/hoid/lp/apexis-connect/declarativeplugin/kdeconnectdeclarativeplugin_autogen/include/moc_pointerlocker.cpp.json
+/home/hoid/lp/apexis-connect/declarativeplugin/kdeconnectdeclarativeplugin_autogen/include/moc_pointerlockerwayland.cpp.json
+/home/hoid/lp/apexis-connect/declarativeplugin/kdeconnectdeclarativeplugin_autogen/include/moc_responsewaiter.cpp.json
+/home/hoid/lp/apexis-connect/declarativeplugin/kdeconnectdeclarativeplugin_autogen/include/pointerlockerwayland.moc.json

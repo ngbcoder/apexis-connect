@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "PointerLockerWayland",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "PointerLockerWayland",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractPointerLocker"
+                }
+            ]
+        }
+    ],
+    "inputFile": "pointerlockerwayland.h",
+    "outputRevision": 69
+}

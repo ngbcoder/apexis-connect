@@ -147,6 +147,20 @@ Kirigami.ApplicationWindow {
                     }
                 }
             }
+            HeroHeader {
+                Layout.fillWidth: true
+                compact: true
+                iconName: "kdeconnect"
+                title: i18nd("kdeconnect-app", "Devices")
+                subtitle: devicesModel.busy
+                    ? i18nd("kdeconnect-app", "Scanning...")
+                    : i18np("%1 device", "%1 devices", devices.count)
+                animating: devicesModel.busy
+                topPadding: 16
+                bottomPadding: 16
+                hubSize: 48
+            }
+
             QQC2.ScrollView {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
@@ -156,12 +170,19 @@ Kirigami.ApplicationWindow {
                     clip: true
                     activeFocusOnTab: true
                     keyNavigationEnabled: true
+                    spacing: 8
+                    topMargin: 8
+                    bottomMargin: 16
+                    leftMargin: 12
+                    rightMargin: 12
                     Accessible.role: Accessible.List
 
                     section {
                         property: "status"
-                        delegate: Kirigami.ListSectionHeader {
-                            width: ListView.view.width
+                        delegate: SectionLabel {
+                            width: ListView.view.width - 24
+                            leftPadding: 8
+                            rightPadding: 8
                             text: switch (parseInt(section)) {
                             case DevicesModel.Paired:
                                 return i18nd("kdeconnect-app", "Remembered");
@@ -172,11 +193,12 @@ Kirigami.ApplicationWindow {
                             }
                         }
                     }
-                    Kirigami.PlaceholderMessage {
-                        text: i18nd("kdeconnect-app", "No devices found")
-                        icon.name: 'edit-none-symbolic'
+
+                    EmptyStateCard {
+                        iconName: "edit-none-symbolic"
+                        title: i18nd("kdeconnect-app", "No devices found")
                         anchors.centerIn: parent
-                        width: parent.width - (Kirigami.Units.largeSpacing * 4)
+                        width: parent.width - 32
                         visible: devices.count === 0 && !devicesModel.busy
                     }
 
@@ -190,13 +212,17 @@ Kirigami.ApplicationWindow {
                     }
                     delegate: QQC2.ItemDelegate {
                         id: delegate
+                        readonly property bool isConnected: (model.status & (DevicesModel.Reachable | DevicesModel.Paired)) === (DevicesModel.Reachable | DevicesModel.Paired)
+                        readonly property bool isReachable: (model.status & DevicesModel.Reachable) !== 0
                         icon.name: iconName
                         text: Kirigami.MnemonicData.richTextLabel
                         Accessible.name: Kirigami.MnemonicData.plainTextLabel ?? model.name // fallback needed for KF < 6.12
-                        width: ListView.view.width
+                        width: ListView.view.width - 24
                         highlighted: (pageStack.items[0] as DevicePage)?.currentDevice === device
                         Accessible.role: Accessible.PageTab
                         Accessible.description: toolTip
+                        opacity: isReachable ? 1.0 : 0.72
+                        padding: 12
 
                         Kirigami.MnemonicData.enabled: enabled && visible
                         Kirigami.MnemonicData.controlType: Kirigami.MnemonicData.MenuItem
@@ -207,11 +233,50 @@ Kirigami.ApplicationWindow {
                             onActivated: clicked()
                         }
 
-                        contentItem: Kirigami.IconTitleSubtitle {
-                            title: delegate.text
-                            subtitle: toolTip
-                            selected: delegate.highlighted
-                            icon: icon.fromControlsIcon(delegate.icon)
+                        background: Rectangle {
+                            radius: 16
+                            color: delegate.highlighted
+                                ? Qt.rgba(21/255, 101/255, 192/255, 0.16)
+                                : delegate.hovered
+                                    ? Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.06)
+                                    : Kirigami.Theme.alternateBackgroundColor
+                            border.width: delegate.highlighted ? 1.5 : 1
+                            border.color: delegate.highlighted
+                                ? "#1565C0"
+                                : Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
+                        }
+
+                        contentItem: RowLayout {
+                            spacing: 12
+
+                            IconBadge {
+                                iconName: delegate.icon.name
+                                badgeSize: 40
+                                containerColor: delegate.isConnected
+                                    ? Qt.rgba(46/255, 125/255, 50/255, 0.16)
+                                    : Qt.rgba(21/255, 101/255, 192/255, 0.14)
+                                iconColor: delegate.isConnected ? "#2E7D32" : Kirigami.Theme.textColor
+                            }
+
+                            ColumnLayout {
+                                Layout.fillWidth: true
+                                spacing: 2
+
+                                QQC2.Label {
+                                    text: delegate.text
+                                    elide: Text.ElideRight
+                                    font.weight: delegate.highlighted ? Font.DemiBold : Font.Medium
+                                    Layout.fillWidth: true
+                                }
+
+                                QQC2.Label {
+                                    text: toolTip
+                                    elide: Text.ElideRight
+                                    font.pixelSize: 12
+                                    color: delegate.isConnected ? "#2E7D32" : (delegate.isReachable ? "#1565C0" : Kirigami.Theme.disabledTextColor)
+                                    Layout.fillWidth: true
+                                }
+                            }
                         }
 
                         onClicked: {

@@ -1,0 +1,379 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "D-Bus Interface",
+                    "value": "org.kde.kdeconnect.daemon"
+                }
+            ],
+            "className": "Daemon",
+            "lineNumber": 23,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 24,
+                    "isConst": true,
+                    "lineNumber": 52,
+                    "name": "selfId",
+                    "returnType": "QString"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 27,
+                    "name": "pairingRequests",
+                    "notify": "pairingRequestsChanged",
+                    "override": false,
+                    "read": "pairingRequests",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 28,
+                    "name": "customDevices",
+                    "notify": "customDevicesChanged",
+                    "override": false,
+                    "read": "customDevices",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setCustomDevices"
+                }
+            ],
+            "qualifiedClassName": "Daemon",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 77,
+                    "name": "deviceAdded",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 78,
+                    "name": "deviceRemoved",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "isVisible",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 79,
+                    "name": "deviceVisibilityChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 80,
+                    "name": "deviceListChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "announcedName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 81,
+                    "name": "announcedNameChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 82,
+                    "name": "pairingRequestsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "linkProviders",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 83,
+                    "name": "linkProvidersChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "customDevices",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 84,
+                    "name": "customDevicesChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 55,
+                    "name": "forceOnNetworkChange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 9,
+                    "lineNumber": 58,
+                    "name": "announcedName",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 59,
+                    "name": "setAnnouncedName",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "onlyReachable",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "onlyPaired",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 11,
+                    "isConst": true,
+                    "lineNumber": 62,
+                    "name": "devices",
+                    "returnType": "QStringList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "onlyReachable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 12,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 62,
+                    "name": "devices",
+                    "returnType": "QStringList"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 62,
+                    "name": "devices",
+                    "returnType": "QStringList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "onlyReachable",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "onlyPaired",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 14,
+                    "isConst": true,
+                    "lineNumber": 64,
+                    "name": "deviceNames",
+                    "returnType": "QMap<QString,QString>"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "onlyReachable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 15,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 64,
+                    "name": "deviceNames",
+                    "returnType": "QMap<QString,QString>"
+                },
+                {
+                    "access": "public",
+                    "index": 16,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 64,
+                    "name": "deviceNames",
+                    "returnType": "QMap<QString,QString>"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 17,
+                    "isConst": true,
+                    "lineNumber": 66,
+                    "name": "deviceIdByName",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 18,
+                    "isConst": true,
+                    "lineNumber": 69,
+                    "name": "linkProviders",
+                    "returnType": "QStringList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "linkProvider",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 72,
+                    "name": "setLinkProviderState",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "eventId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "title",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "iconName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 20,
+                    "lineNumber": 74,
+                    "name": "sendSimpleNotification",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "dl",
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 87,
+                    "name": "onNewDeviceLink",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "deviceInfo",
+                            "type": "DeviceInfo"
+                        }
+                    ],
+                    "index": 22,
+                    "lineNumber": 88,
+                    "name": "onDeviceInfoUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 23,
+                    "lineNumber": 89,
+                    "name": "onDeviceStatusChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "daemon.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,6 @@
+--interactive
+--resource
+/home/hoid/lp/apexis-connect/smsapp/.qt/rcc/qmake_org_kde_kdeconnect_sms.qrc
+--resource
+/home/hoid/lp/apexis-connect/smsapp/.qt/rcc/kdeconnect-sms_raw_qml_0.qrc
+/home/hoid/lp/apexis-connect/bin/kdeconnect-sms

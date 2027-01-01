@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "ConnectionMultiplexer",
+            "lineNumber": 28,
+            "object": true,
+            "qualifiedClassName": "ConnectionMultiplexer",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "connectionmultiplexer.h",
+    "outputRevision": 69
+}

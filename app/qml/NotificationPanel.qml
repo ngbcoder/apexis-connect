@@ -24,16 +24,22 @@ Kirigami.ScrollablePage {
         console.log("pluginInterface =", pluginInterface);
     }
 
-    Kirigami.PlaceholderMessage {
+    EmptyStateCard {
         parent: page
         anchors.centerIn: parent
-        width: parent.width - Kirigami.Units.gridUnit * 4
+        width: Math.min(parent.width - 32, 340)
         visible: notificationsView.count === 0
-        icon.name: "notifications"
-        text: i18nc("@info:placeholder", "No notifications")
+        iconName: "notifications"
+        title: i18nc("@info:placeholder", "No notifications")
     }
 
     Column {
+        spacing: 8
+        topPadding: 12
+        bottomPadding: 24
+        leftPadding: 16
+        rightPadding: 16
+
         Repeater {
             id: notificationsView
 
@@ -52,13 +58,10 @@ Kirigami.ScrollablePage {
                 property bool replying: false
 
                 hoverEnabled: true
-                width: parent.width
+                width: parent.width - 32
                 height: implicitHeight
                 clip: true
-                topPadding: index != 0 ? Kirigami.Units.mediumSpacing * 2 : 0
-                bottomPadding: index != notificationsModel.count - 1 ? Kirigami.Units.mediumSpacing * 2 : 0
-                leftPadding: LayoutMirroring.enabled ? 0 : Kirigami.Units.smallSpacing
-                rightPadding: LayoutMirroring.enabled ? Kirigami.Units.smallSpacing : 0
+                padding: 14
                 Layout.margins: 0
                 Kirigami.Theme.colorSet: Kirigami.Theme.View
                 Kirigami.Theme.inherit: false
@@ -81,14 +84,6 @@ Kirigami.ScrollablePage {
 
                 }
 
-                Kirigami.Separator {
-                    anchors.bottom: parent.bottom
-                    anchors.horizontalCenter: parent.horizontalCenter
-                    width: parent.width
-                    opacity: 0.5
-                    visible: index < notificationsModel.count - 1
-                }
-
                 Behavior on height {
                     NumberAnimation {
                         duration: Kirigami.Units.shortDuration
@@ -97,7 +92,11 @@ Kirigami.ScrollablePage {
 
                 }
 
-                background: Item {
+                background: Rectangle {
+                    radius: 16
+                    color: Kirigami.Theme.alternateBackgroundColor
+                    border.width: 1
+                    border.color: Qt.rgba(Kirigami.Theme.textColor.r, Kirigami.Theme.textColor.g, Kirigami.Theme.textColor.b, 0.08)
                 }
 
                 contentItem: ColumnLayout {

@@ -1,0 +1,38 @@
+# CMake generated Testfile for 
+# Source directory: /home/hoid/lp/apexis-connect/plugins
+# Build directory: /home/hoid/lp/apexis-connect/plugins
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+subdirs("ping")
+subdirs("handover")
+subdirs("connectivity-report")
+subdirs("remotecommands")
+subdirs("remotecontrol")
+subdirs("remotesystemvolume")
+subdirs("clipboard")
+subdirs("runcommand")
+subdirs("digitizer")
+subdirs("battery")
+subdirs("presenter")
+subdirs("mpriscontrol")
+subdirs("mprisremote")
+subdirs("contacts")
+subdirs("share")
+subdirs("remotekeyboard")
+subdirs("notifications")
+subdirs("findmyphone")
+subdirs("telephony")
+subdirs("mousepad")
+subdirs("sms")
+subdirs("screensaver-inhibit")
+subdirs("virtualmonitor")
+subdirs("mmtelephony")
+subdirs("shareinputdevices")
+subdirs("shareinputdevicesremote")
+subdirs("lockdevice")
+subdirs("sendnotifications")
+subdirs("sftp")
+subdirs("pausemusic")
+subdirs("findthisdevice")
+subdirs("systemvolume")

@@ -193,4 +193,28 @@ ClipboardDbusInterface::ClipboardDbusInterface(const QString &deviceId, QObject 
     connect(this, &OrgKdeKdeconnectDeviceClipboardInterface::autoShareDisabledChanged, this, &ClipboardDbusInterface::autoShareDisabledChangedProxy);
 }
 
+HandoverDbusInterface::HandoverDbusInterface(const QString &deviceId, QObject *parent)
+    : QObject(parent)
+    , m_iface(DaemonDbusInterface::service(),
+              QStringLiteral("/modules/kdeconnect/devices/%1/handover").arg(deviceId),
+              QStringLiteral("org.kde.kdeconnect.device.handover"),
+              QDBusConnection::sessionBus())
+{
+}
+
+QVariantList HandoverDbusInterface::getBluetoothDevices()
+{
+    const QDBusMessage msg = QDBusMessage::createMethodCall(m_iface.service(), m_iface.path(), m_iface.interface(), QStringLiteral("getBluetoothDevices"));
+    const QDBusReply<QVariantList> reply = QDBusConnection::sessionBus().call(msg);
+    return reply.isValid() ? reply.value() : QVariantList();
+}
+
+bool HandoverDbusInterface::requestHandover(const QString &address, const QString &kind)
+{
+    QDBusMessage msg = QDBusMessage::createMethodCall(m_iface.service(), m_iface.path(), m_iface.interface(), QStringLiteral("requestHandover"));
+    msg << address << kind;
+    const QDBusReply<bool> reply = QDBusConnection::sessionBus().call(msg);
+    return reply.isValid() && reply.value();
+}
+
 #include "moc_dbusinterfaces.cpp"

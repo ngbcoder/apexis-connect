@@ -1,0 +1,98 @@
+{
+    "classes": [
+        {
+            "className": "LinkProvider",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "LinkProvider",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 42,
+                    "name": "connectionReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceInfo",
+                            "type": "DeviceInfo"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 44,
+                    "name": "deviceInfoUpdated",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 34,
+                    "name": "onStart",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 35,
+                    "name": "onStop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 36,
+                    "name": "onNetworkChange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "oldPtr",
+                            "type": "DeviceLink*"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 37,
+                    "name": "onLinkDestroyed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "suspend",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 39,
+                    "name": "suspend",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "linkprovider.h",
+    "outputRevision": 69
+}

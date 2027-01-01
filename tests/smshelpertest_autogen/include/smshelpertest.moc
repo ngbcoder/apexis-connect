@@ -1,0 +1,192 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'smshelpertest.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.12.1)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'smshelpertest.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.12.1. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN13SmsHelperTestE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto SmsHelperTest::qt_create_metaobjectdata<qt_meta_tag_ZN13SmsHelperTestE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "SmsHelperTest",
+        "testSimplePhoneMatch",
+        "",
+        "testMessyPhoneMatch",
+        "testMissingCountryCode",
+        "testLeadingZeros",
+        "testLongDistancePhoneNumber",
+        "testShortCodePhoneNumberNonMatch",
+        "testShortCodeMatch",
+        "testShortCodeNonMatch",
+        "testAustralianShortCodeNumberNonMatch",
+        "testAustralianShortCodeMatch",
+        "testAustralianShortCodeNonMatch",
+        "testAustralianNumberMatch",
+        "testAustralianAndSwissCountryCode",
+        "testCzechRepublicShortCodeNumberNonMatch",
+        "testCzechRepublicShortCodeMatch",
+        "testCzechRepublicShortCodeNonMatch",
+        "testDifferentPhoneNumbers1",
+        "testDifferentPhoneNumbers2",
+        "testAllZeros",
+        "testEmptyInput",
+        "benchmark_serialize",
+        "benchmark_deserialize"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+        // Slot 'testSimplePhoneMatch'
+        QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testMessyPhoneMatch'
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testMissingCountryCode'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testLeadingZeros'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testLongDistancePhoneNumber'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testShortCodePhoneNumberNonMatch'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testShortCodeMatch'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testShortCodeNonMatch'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testAustralianShortCodeNumberNonMatch'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testAustralianShortCodeMatch'
+        QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testAustralianShortCodeNonMatch'
+        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testAustralianNumberMatch'
+        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testAustralianAndSwissCountryCode'
+        QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCzechRepublicShortCodeNumberNonMatch'
+        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCzechRepublicShortCodeMatch'
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCzechRepublicShortCodeNonMatch'
+        QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testDifferentPhoneNumbers1'
+        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testDifferentPhoneNumbers2'
+        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testAllZeros'
+        QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testEmptyInput'
+        QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'benchmark_serialize'
+        QtMocHelpers::SlotData<void()>(22, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'benchmark_deserialize'
+        QtMocHelpers::SlotData<void()>(23, 2, QMC::AccessPrivate, QMetaType::Void),
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<SmsHelperTest, qt_meta_tag_ZN13SmsHelperTestE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject SmsHelperTest::staticMetaObject = { {
+    QMetaObject::SuperData::link<QObject::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13SmsHelperTestE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13SmsHelperTestE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN13SmsHelperTestE_t>.metaTypes,
+    nullptr
+} };
+
+void SmsHelperTest::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<SmsHelperTest *>(_o);
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        switch (_id) {
+        case 0: _t->testSimplePhoneMatch(); break;
+        case 1: _t->testMessyPhoneMatch(); break;
+        case 2: _t->testMissingCountryCode(); break;
+        case 3: _t->testLeadingZeros(); break;
+        case 4: _t->testLongDistancePhoneNumber(); break;
+        case 5: _t->testShortCodePhoneNumberNonMatch(); break;
+        case 6: _t->testShortCodeMatch(); break;
+        case 7: _t->testShortCodeNonMatch(); break;
+        case 8: _t->testAustralianShortCodeNumberNonMatch(); break;
+        case 9: _t->testAustralianShortCodeMatch(); break;
+        case 10: _t->testAustralianShortCodeNonMatch(); break;
+        case 11: _t->testAustralianNumberMatch(); break;
+        case 12: _t->testAustralianAndSwissCountryCode(); break;
+        case 13: _t->testCzechRepublicShortCodeNumberNonMatch(); break;
+        case 14: _t->testCzechRepublicShortCodeMatch(); break;
+        case 15: _t->testCzechRepublicShortCodeNonMatch(); break;
+        case 16: _t->testDifferentPhoneNumbers1(); break;
+        case 17: _t->testDifferentPhoneNumbers2(); break;
+        case 18: _t->testAllZeros(); break;
+        case 19: _t->testEmptyInput(); break;
+        case 20: _t->benchmark_serialize(); break;
+        case 21: _t->benchmark_deserialize(); break;
+        default: ;
+        }
+    }
+    (void)_a;
+}
+
+const QMetaObject *SmsHelperTest::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *SmsHelperTest::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13SmsHelperTestE_t>.strings))
+        return static_cast<void*>(this);
+    return QObject::qt_metacast(_clname);
+}
+
+int SmsHelperTest::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = QObject::qt_metacall(_c, _id, _a);
+    if (_id < 0)
+        return _id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        if (_id < 22)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 22;
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 22)
+            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
+        _id -= 22;
+    }
+    return _id;
+}
+QT_WARNING_POP

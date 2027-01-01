@@ -1,0 +1,6 @@
+/home/hoid/lp/apexis-connect/smsapp/kdeconnect-sms_autogen/include/../EWIEGA46WW/moc_attachmentshelper.cpp.json
+/home/hoid/lp/apexis-connect/smsapp/kdeconnect-sms_autogen/include/main.moc.json
+/home/hoid/lp/apexis-connect/smsapp/kdeconnect-sms_autogen/include/moc_attachmentinfo.cpp.json
+/home/hoid/lp/apexis-connect/smsapp/kdeconnect-sms_autogen/include/moc_conversationlistmodel.cpp.json
+/home/hoid/lp/apexis-connect/smsapp/kdeconnect-sms_autogen/include/moc_conversationmodel.cpp.json
+/home/hoid/lp/apexis-connect/smsapp/kdeconnect-sms_autogen/include/moc_conversationssortfilterproxymodel.cpp.json
